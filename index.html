@@ -212,11 +212,14 @@ a.pill:hover{border-color:var(--cyan);color:var(--cyan)}
 .res-actions .btn{width:100%;justify-content:center}
 @media(max-width:900px){.res-actions{display:grid;grid-template-columns:1fr 1fr}}
 @media(max-width:520px){.res-actions{grid-template-columns:1fr}}
-.res-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:22px;align-items:stretch}
-@media(max-width:960px){.res-grid{grid-template-columns:1fr}}
+.res-grid{display:grid;grid-template-columns:1.15fr .85fr;grid-template-rows:1fr auto auto;gap:18px 22px;align-items:stretch}
+.exp-panel{grid-column:1;grid-row:1 / span 3;display:flex;flex-direction:column}
+.skills-panel{grid-column:2;grid-row:1;display:flex;flex-direction:column}
+.edu-panel{grid-column:2;grid-row:2}
+.lang-panel{grid-column:2;grid-row:3}
+@media(max-width:960px){.res-grid{grid-template-columns:1fr;grid-template-rows:auto}.exp-panel,.skills-panel,.edu-panel,.lang-panel{grid-column:auto;grid-row:auto}.exp-panel{order:-1}}
 
 .panel{background:var(--steel);border:1px solid var(--line);border-radius:16px;padding:22px}
-.res-grid > .panel{display:flex;flex-direction:column;height:100%}
 .panel-title{display:flex;align-items:center;gap:10px;font-size:18px;font-weight:700;margin-bottom:18px;padding-bottom:12px;border-bottom:1px solid var(--line)}
 .panel-title svg{width:20px;height:20px;stroke:var(--cyan);fill:none;stroke-width:2;flex:none}
 
@@ -236,8 +239,6 @@ a.pill:hover{border-color:var(--cyan);color:var(--cyan)}
 .tl-list{padding-left:18px;display:grid;gap:5px;color:#b7c5de;font-size:14.5px;line-height:1.55}
 
 /* Resume Side: Skills, Education, Languages */
-.res-side{display:flex;flex-direction:column;gap:18px;height:100%}
-.res-side .panel:first-child{flex:1;display:flex;flex-direction:column}
 .sk-groups{display:grid;gap:12px;flex:1;align-content:space-between}
 .sk-box{background:#091020;border:1px solid var(--line);border-radius:12px;padding:14px 16px}
 .sk-box h4{display:flex;align-items:center;gap:8px;font:600 13px var(--mono);color:var(--cyan);margin-bottom:9px;text-transform:uppercase;letter-spacing:.04em}
@@ -418,8 +419,52 @@ footer{border-top:1px solid var(--line);padding:34px 0;color:var(--mute);font-si
 .top .pg circle{fill:none;stroke:var(--cyan);stroke-width:3;stroke-dasharray:157;stroke-dashoffset:157;stroke-linecap:round}
 [hidden]{display:none!important}
 
+.print-header{display:none}
+@page{size:A4 portrait;margin:0}
 @media(prefers-reduced-motion:reduce){.js .rv{opacity:1;transform:none}*{animation:none!important;transition:none!important}.in{opacity:1;transform:none}}
-@media print{header,.hero,#lab,#connect,#contact,.top{display:none!important}body{background:#fff;color:#111}#resume{border:0;padding:0;background:#fff}.panel,.res-top,.sk-box,.edu-card{background:#fff;border-color:#ccc;color:#111}.tl-role,.edu-card strong{color:#000}.tl-list,.res-top p{color:#222}}
+@media print{
+  html{background:#fff!important;overflow:visible!important}
+  body{background:#fff!important;color:#111827!important;font:400 9.3pt/1.34 'Segoe UI',Arial,sans-serif!important;padding:10mm 13mm!important;margin:0!important;overflow:visible!important;-webkit-print-color-adjust:exact;print-color-adjust:exact}
+  header,.hero,#projects,#lab,#focus,#faq,#connect,#contact,footer,.top,noscript,
+  #resume .sec-head,.res-actions,.res-meta,.panel-title svg,.res-top h3 svg,.sk-box h4 svg,.edu-card svg,.tl-dot,.tl::before{display:none!important}
+  #resume{display:block!important;background:#fff!important;border:0!important;padding:0!important;margin:0!important}
+  #resume::after{display:none!important}
+  #resume .wrap{width:100%!important;max-width:none!important;margin:0!important}
+  .print-header{display:block!important;text-align:center;margin-bottom:9px;padding-bottom:4px}
+  .print-header h2{font-size:18pt!important;font-weight:700!important;color:#1e3a5f!important;letter-spacing:.03em;margin:0 0 2px!important;line-height:1.1}
+  .print-header .ph-role{font-size:9.6pt!important;font-weight:700!important;color:#111827!important;margin:0 0 2px!important}
+  .print-header .ph-meta{font-size:8.6pt!important;color:#374151!important;margin:0!important}
+  .res-top{display:block!important;background:none!important;border:0!important;border-radius:0!important;padding:0!important;margin:0 0 8px!important}
+  .res-top h3,.panel-title{display:block!important;font-size:10pt!important;font-weight:700!important;text-transform:uppercase;letter-spacing:.04em;color:#1e3a5f!important;border-bottom:1.5px solid #1e3a5f!important;padding:0 0 2px!important;margin:0 0 5px!important}
+  .res-top p{font-size:9pt!important;line-height:1.34!important;color:#1f2937!important;margin:0!important}
+  .res-grid{display:block!important}
+  .panel{background:none!important;border:0!important;border-radius:0!important;padding:0!important;margin:0 0 8px!important;height:auto!important;display:block!important}
+  .lang-panel{margin-bottom:0!important}
+  .sk-groups{display:grid!important;gap:3px!important}
+  .sk-box{background:none!important;border:0!important;border-radius:0!important;padding:0!important;font-size:9pt!important;line-height:1.32!important}
+  .sk-box h4{display:inline!important;font:700 9pt/1.32 'Segoe UI',Arial,sans-serif!important;color:#0f172a!important;text-transform:none!important;letter-spacing:0!important;margin:0!important}
+  .sk-box h4::after{content:": "}
+  .chips{display:inline!important}
+  .chip{display:inline!important;background:none!important;border:0!important;padding:0!important;font-size:9pt!important;color:#1f2937!important}
+  .chip:not(:last-child)::after{content:", "}
+  .tl{display:block!important;padding:0!important}
+  .tl-item{margin-bottom:6px!important;break-inside:avoid;page-break-inside:avoid}
+  .tl-head{display:flex!important;justify-content:space-between!important;align-items:baseline!important;gap:8px!important}
+  .tl-role{font-size:9.5pt!important;font-weight:700!important;color:#0f172a!important}
+  .tl-date{font:italic 8.6pt/1.2 'Segoe UI',Arial,sans-serif!important;color:#374151!important;background:none!important;border:0!important;padding:0!important}
+  .tl-org{font-size:9pt!important;font-weight:600!important;color:#1e3a5f!important;margin:0 0 2px!important}
+  .tl-org a{color:#1e3a5f!important;border:0!important;text-decoration:none!important}
+  .tl-list{display:block!important;font-size:8.8pt!important;line-height:1.3!important;color:#1f2937!important;padding-left:15px!important;margin:0!important}
+  .tl-list li{margin-bottom:1.5px!important}
+  .tl-list a{color:#1e3a5f!important;text-decoration:none!important}
+  .edu-list{display:grid!important;gap:2px!important}
+  .edu-card{background:none!important;border:0!important;padding:0!important;display:block!important}
+  .edu-card strong,.edu-card span{display:inline!important;font-size:9pt!important;color:#1f2937!important}
+  .edu-card strong::after{content:" — ";font-weight:400}
+  .lang-row{display:block!important}
+  .lang-pill{background:none!important;border:0!important;padding:0!important;font:400 9pt/1.3 'Segoe UI',Arial,sans-serif!important;color:#1f2937!important}
+  .lang-pill:not(:last-child)::after{content:"  |  ";color:#64748b}
+}
 </style>
 </head>
 <body>
@@ -499,6 +544,12 @@ footer{border-top:1px solid var(--line);padding:34px 0;color:var(--mute);font-si
 <!-- SECTION 1: RESUME (RIGHT AFTER HERO) -->
 <section id="resume" class="alt">
 <div class="wrap">
+<div class="print-header">
+  <h2>SHUBHAM CHAUDHARY</h2>
+  <p class="ph-role">Cybersecurity Researcher | Threat Hunting | Malware Analysis | Digital Forensics | Ethical Hacking</p>
+  <p class="ph-meta">+91 7627829695 &nbsp;|&nbsp; xpert4cyber@gmail.com &nbsp;|&nbsp; Himachal Pradesh, India &nbsp;|&nbsp; Open to Remote / Hybrid</p>
+  <p class="ph-meta">xpert4cyber.com &nbsp;|&nbsp; github.com/xpert4cyber/Learn2Scripting</p>
+</div>
 <div class="sec-head">
   <div class="sec-title-wrap">
     <div class="sec-ico" aria-hidden="true">
@@ -525,16 +576,42 @@ footer{border-top:1px solid var(--line);padding:34px 0;color:var(--mute);font-si
     </div>
   </div>
   <div class="res-actions">
-    <button type="button" class="btn p" onclick="window.print()"><svg viewBox="0 0 24 24"><path d="M6 9V2h12v7"/><path d="M6 18H4a2 2 0 0 1-2-2v-5a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2v5a2 2 0 0 1-2 2h-2"/><rect x="6" y="14" width="12" height="8"/></svg>Print / Save Resume</button>
+    <button type="button" class="btn p" id="print-btn"><svg viewBox="0 0 24 24"><path d="M6 9V2h12v7"/><path d="M6 18H4a2 2 0 0 1-2-2v-5a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2v5a2 2 0 0 1-2 2h-2"/><rect x="6" y="14" width="12" height="8"/></svg>Print / Save Resume</button>
     <a class="btn" href="#contact"><svg viewBox="0 0 24 24"><path d="M22 2 11 13M22 2l-7 20-4-9-9-4z"/></svg>Schedule Interview</a>
   </div>
 </div>
 
-<!-- Resume Grid: Experience + Skills/Education -->
+<!-- Resume Grid: Skills First in DOM for Print, Experience Left Column on Desktop -->
 <div class="res-grid">
+  <div class="panel skills-panel">
+    <div class="panel-title"><svg viewBox="0 0 24 24"><path d="M12 2v4M12 18v4M4.93 4.93l2.83 2.83M16.24 16.24l2.83 2.83M2 12h4M18 12h4M4.93 19.07l2.83-2.83M16.24 7.76l2.83-2.83"/></svg>Core Skills</div>
+    <div class="sk-groups">
+      <div class="sk-box">
+        <h4><svg viewBox="0 0 24 24"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>Security Operations</h4>
+        <div class="chips"><span class="chip">Threat Hunting &amp; Monitoring</span><span class="chip">Incident Response</span><span class="chip">Log Analysis</span><span class="chip">SIEM Concepts</span><span class="chip">Vulnerability Assessment</span></div>
+      </div>
+      <div class="sk-box">
+        <h4><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 3v4M12 17v4M3 12h4M17 12h4"/></svg>Offensive Security</h4>
+        <div class="chips"><span class="chip">Ethical Hacking</span><span class="chip">Penetration Testing</span><span class="chip">Vulnerability Research</span><span class="chip">OSINT</span><span class="chip">Dark Web Research</span></div>
+      </div>
+      <div class="sk-box">
+        <h4><svg viewBox="0 0 24 24"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.35-4.35"/></svg>Analysis &amp; Forensics</h4>
+        <div class="chips"><span class="chip">Malware Analysis</span><span class="chip">Digital Forensics</span><span class="chip">CVE Analysis</span><span class="chip">Threat Actor &amp; Campaign Analysis</span></div>
+      </div>
+      <div class="sk-box">
+        <h4><svg viewBox="0 0 24 24"><rect x="2" y="3" width="20" height="7" rx="1"/><rect x="2" y="14" width="20" height="7" rx="1"/><circle cx="6" cy="6.5" r="1"/><circle cx="6" cy="17.5" r="1"/></svg>Infrastructure</h4>
+        <div class="chips"><span class="chip">Networking</span><span class="chip">Linux Server Admin</span><span class="chip">Windows Server</span><span class="chip">AWS / Cloud Computing</span></div>
+      </div>
+      <div class="sk-box">
+        <h4><svg viewBox="0 0 24 24"><path d="m16 18 6-6-6-6M8 6l-6 6 6 6"/></svg>Other</h4>
+        <div class="chips"><span class="chip">Technical Writing</span><span class="chip">Scripting (Python, Bash, PowerShell, Batch)</span><span class="chip">Security Training &amp; Mentoring</span></div>
+      </div>
+    </div>
+  </div>
+
   <!-- Experience Timeline -->
-  <div class="panel">
-    <div class="panel-title"><svg viewBox="0 0 24 24"><rect x="2" y="7" width="20" height="14" rx="2"/><path d="M16 21V5a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v16"/></svg>Professional Experience (2019 – Present)</div>
+  <div class="panel exp-panel">
+    <div class="panel-title"><svg viewBox="0 0 24 24"><rect x="2" y="7" width="20" height="14" rx="2"/><path d="M16 21V5a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v16"/></svg>Professional Experience</div>
     <div class="tl">
       <article class="tl-item now">
         <span class="tl-dot" aria-hidden="true"></span>
@@ -595,52 +672,23 @@ footer{border-top:1px solid var(--line);padding:34px 0;color:var(--mute);font-si
     </div>
   </div>
 
-  <!-- Core Skills, Education, Languages -->
-  <div class="res-side">
-    <div class="panel">
-      <div class="panel-title"><svg viewBox="0 0 24 24"><path d="M12 2v4M12 18v4M4.93 4.93l2.83 2.83M16.24 16.24l2.83 2.83M2 12h4M18 12h4M4.93 19.07l2.83-2.83M16.24 7.76l2.83-2.83"/></svg>Core Skills</div>
-      <div class="sk-groups">
-        <div class="sk-box">
-          <h4><svg viewBox="0 0 24 24"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>Security Operations</h4>
-          <div class="chips"><span class="chip">Threat Hunting &amp; Monitoring</span><span class="chip">Incident Response</span><span class="chip">Log Analysis</span><span class="chip">SIEM Concepts</span><span class="chip">Vulnerability Assessment</span></div>
-        </div>
-        <div class="sk-box">
-          <h4><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 3v4M12 17v4M3 12h4M17 12h4"/></svg>Offensive Security</h4>
-          <div class="chips"><span class="chip">Ethical Hacking</span><span class="chip">Penetration Testing</span><span class="chip">Vulnerability Research</span><span class="chip">OSINT</span><span class="chip">Dark Web Research</span></div>
-        </div>
-        <div class="sk-box">
-          <h4><svg viewBox="0 0 24 24"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.35-4.35"/></svg>Analysis &amp; Forensics</h4>
-          <div class="chips"><span class="chip">Malware Analysis</span><span class="chip">Digital Forensics</span><span class="chip">CVE Analysis</span><span class="chip">Threat Actor &amp; Campaign Analysis</span></div>
-        </div>
-        <div class="sk-box">
-          <h4><svg viewBox="0 0 24 24"><rect x="2" y="3" width="20" height="7" rx="1"/><rect x="2" y="14" width="20" height="7" rx="1"/><circle cx="6" cy="6.5" r="1"/><circle cx="6" cy="17.5" r="1"/></svg>Infrastructure</h4>
-          <div class="chips"><span class="chip">Networking</span><span class="chip">Linux Server Admin</span><span class="chip">Windows Server</span><span class="chip">AWS / Cloud Computing</span></div>
-        </div>
-        <div class="sk-box">
-          <h4><svg viewBox="0 0 24 24"><path d="m16 18 6-6-6-6M8 6l-6 6 6 6"/></svg>Other &amp; Enablement</h4>
-          <div class="chips"><span class="chip">Technical Writing</span><span class="chip">Scripting (Python, Bash, PowerShell, Batch)</span><span class="chip">Security Training &amp; Mentoring</span></div>
-        </div>
+  <div class="panel edu-panel">
+    <div class="panel-title"><svg viewBox="0 0 24 24"><path d="M22 10v6M2 10l10-5 10 5-10 5z"/><path d="M6 12v5c3 3 9 3 12 0v-5"/></svg>Education</div>
+    <div class="edu-list">
+      <div class="edu-card">
+        <svg viewBox="0 0 24 24"><circle cx="12" cy="8" r="6"/><path d="M15.477 12.89 17 22l-5-3-5 3 1.523-9.11"/></svg>
+        <div><strong>Diploma in IT (Cyber Security), 1 Year</strong><span>Cyber Defence Intelligence (2019 – 2020)</span></div>
+      </div>
+      <div class="edu-card">
+        <svg viewBox="0 0 24 24"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"/></svg>
+        <div><strong>10th &amp; 12th</strong><span>Himachal Pradesh Board of School Education</span></div>
       </div>
     </div>
+  </div>
 
-    <div class="panel">
-      <div class="panel-title"><svg viewBox="0 0 24 24"><path d="M22 10v6M2 10l10-5 10 5-10 5z"/><path d="M6 12v5c3 3 9 3 12 0v-5"/></svg>Education</div>
-      <div class="edu-list">
-        <div class="edu-card">
-          <svg viewBox="0 0 24 24"><circle cx="12" cy="8" r="6"/><path d="M15.477 12.89 17 22l-5-3-5 3 1.523-9.11"/></svg>
-          <div><strong>Diploma in IT (Cyber Security), 1 Year</strong><span>Cyber Defence Intelligence (2019 – 2020)</span></div>
-        </div>
-        <div class="edu-card">
-          <svg viewBox="0 0 24 24"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"/></svg>
-          <div><strong>10th &amp; 12th</strong><span>Himachal Pradesh Board of School Education</span></div>
-        </div>
-      </div>
-    </div>
-
-    <div class="panel">
-      <div class="panel-title"><svg viewBox="0 0 24 24"><path d="m5 8 6 6M4 14l6-6 2-3M2 5h12M7 2h1M22 22l-5-10-5 10M14 18h6"/></svg>Languages</div>
-      <div class="lang-row"><span class="lang-pill">Hindi</span><span class="lang-pill">English</span><span class="lang-pill">Pahadi</span></div>
-    </div>
+  <div class="panel lang-panel">
+    <div class="panel-title"><svg viewBox="0 0 24 24"><path d="m5 8 6 6M4 14l6-6 2-3M2 5h12M7 2h1M22 22l-5-10-5 10M14 18h6"/></svg>Languages</div>
+    <div class="lang-row"><span class="lang-pill">Hindi</span><span class="lang-pill">English</span><span class="lang-pill">Pahadi</span></div>
   </div>
 </div>
 </div></section>
@@ -1019,6 +1067,11 @@ function goTop(e){
 tb.addEventListener('click',goTop);
 var brandEl=document.querySelector('.brand');
 if(brandEl)brandEl.addEventListener('click',goTop);
+
+var pb=$('print-btn'),origTitle=document.title;
+addEventListener('beforeprint',function(){document.title='Shubham_Chaudhary_Resume'});
+addEventListener('afterprint',function(){document.title=origTitle});
+if(pb)pb.addEventListener('click',function(){document.title='Shubham_Chaudhary_Resume';window.print()});
 
 /* Contact form: validation, animated secure-send log, FormSubmit AJAX */
 var cf=$('cform'),lg=$('lg'),fm=$('fm'),sb=$('sendbtn'),sl=$('sl'),busy=false;
