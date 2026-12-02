@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 28" width="1200" height="28" role="img" aria-label="Animated cyber telemetry divider">
+  <defs>
+    <linearGradient id="divLine" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#060912" stop-opacity="0"/>
+      <stop offset="20%" stop-color="#1f2b45"/>
+      <stop offset="50%" stop-color="#2dd4f0"/>
+      <stop offset="80%" stop-color="#1f2b45"/>
+      <stop offset="100%" stop-color="#060912" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+  <line x1="40" y1="14" x2="1160" y2="14" stroke="url(#divLine)" stroke-width="1.5"/>
+  <!-- Left & Right Traveling Packets -->
+  <circle cx="600" cy="14" r="2.8" fill="#2dd4f0">
+    <animate attributeName="cx" values="600;80" dur="3.2s" repeatCount="indefinite"/>
+    <animate attributeName="opacity" values="0;1;1;0" keyTimes="0;0.15;0.8;1" dur="3.2s" repeatCount="indefinite"/>
+  </circle>
+  <circle cx="600" cy="14" r="2.8" fill="#3ddc97">
+    <animate attributeName="cx" values="600;1120" dur="3.2s" repeatCount="indefinite"/>
+    <animate attributeName="opacity" values="0;1;1;0" keyTimes="0;0.15;0.8;1" dur="3.2s" repeatCount="indefinite"/>
+  </circle>
+  <!-- Center Hex Node -->
+  <polygon points="600,4 609,9 609,19 600,24 591,19 591,9" fill="#0e1526" stroke="#2dd4f0" stroke-width="1.5"/>
+  <circle cx="600" cy="14" r="2.6" fill="#3ddc97">
+    <animate attributeName="opacity" values="1;0.3;1" dur="1.8s" repeatCount="indefinite"/>
+  </circle>
+</svg>

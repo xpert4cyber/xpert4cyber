@@ -1,0 +1,125 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 225" width="1200" height="225" role="img" aria-labelledby="pillarsTitle pillarsDesc">
+  <title id="pillarsTitle">Four Core Cybersecurity &amp; Infrastructure Pillars</title>
+  <desc id="pillarsDesc">Security Operations, Offensive Security, Analysis and Forensics, and Infrastructure and Cloud capabilities of Shubham Chaudhary.</desc>
+
+  <defs>
+    <linearGradient id="cardBg" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#0e1629"/>
+      <stop offset="100%" stop-color="#070c17"/>
+    </linearGradient>
+    <linearGradient id="cyanEdge" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#2dd4f0" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#2dd4f0"/>
+      <stop offset="100%" stop-color="#2dd4f0" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="greenEdge" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#3ddc97" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#3ddc97"/>
+      <stop offset="100%" stop-color="#3ddc97" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="amberEdge" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#ffb020" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#ffb020"/>
+      <stop offset="100%" stop-color="#ffb020" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="redEdge" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#ff4d5e" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#ff4d5e"/>
+      <stop offset="100%" stop-color="#ff4d5e" stop-opacity="0"/>
+    </linearGradient>
+    <clipPath id="c1"><rect x="8" y="8" width="284" height="209" rx="14"/></clipPath>
+    <clipPath id="c2"><rect x="308" y="8" width="284" height="209" rx="14"/></clipPath>
+    <clipPath id="c3"><rect x="608" y="8" width="284" height="209" rx="14"/></clipPath>
+    <clipPath id="c4"><rect x="908" y="8" width="284" height="209" rx="14"/></clipPath>
+  </defs>
+
+  <style>
+    .sans { font-family: 'Segoe UI', 'Ubuntu', -apple-system, BlinkMacSystemFont, sans-serif; }
+    .mono { font-family: 'JetBrains Mono', 'Fira Code', 'Cascadia Code', Consolas, monospace; }
+  </style>
+
+  <!-- CARD 1: SECURITY OPERATIONS -->
+  <g clip-path="url(#c1)">
+    <rect x="8" y="8" width="284" height="209" rx="14" fill="url(#cardBg)"/>
+    <rect x="-80" y="8" width="120" height="3" fill="url(#greenEdge)">
+      <animate attributeName="x" values="-80;292" dur="4s" repeatCount="indefinite"/>
+    </rect>
+    <circle cx="48" cy="48" r="22" fill="#0d2622" stroke="#3ddc97" stroke-width="1.4"/>
+    <path d="M 48 35 L 59 40 V 48 C 59 55 54 60 48 63 C 42 60 37 55 37 48 V 40 Z" fill="none" stroke="#3ddc97" stroke-width="2"/>
+    <path d="M 43 49 L 47 53 L 54 45" fill="none" stroke="#3ddc97" stroke-width="2" stroke-linecap="round"/>
+    <circle cx="268" cy="36" r="3.5" fill="#3ddc97">
+      <animate attributeName="opacity" values="1;0.25;1" dur="2s" repeatCount="indefinite"/>
+    </circle>
+    <text x="28" y="96" class="sans" font-size="18" font-weight="700" fill="#e8eff9">Security Operations</text>
+    <text x="28" y="122" class="mono" font-size="12" fill="#3ddc97">BLUE TEAM &amp; SOC</text>
+    <text x="28" y="148" class="sans" font-size="13.5" fill="#9eb0ce">• Threat Hunting &amp; Monitoring</text>
+    <text x="28" y="170" class="sans" font-size="13.5" fill="#9eb0ce">• Incident Response &amp; Logs</text>
+    <text x="28" y="192" class="sans" font-size="13.5" fill="#9eb0ce">• SIEM &amp; Vuln Assessment</text>
+  </g>
+  <rect x="8" y="8" width="284" height="209" rx="14" fill="none" stroke="#1f2b45" stroke-width="1.3"/>
+
+  <!-- CARD 2: OFFENSIVE SECURITY -->
+  <g clip-path="url(#c2)">
+    <rect x="308" y="8" width="284" height="209" rx="14" fill="url(#cardBg)"/>
+    <rect x="220" y="8" width="120" height="3" fill="url(#redEdge)">
+      <animate attributeName="x" values="220;592" dur="4s" begin="1s" repeatCount="indefinite"/>
+    </rect>
+    <circle cx="348" cy="48" r="22" fill="#28121b" stroke="#ff4d5e" stroke-width="1.4"/>
+    <circle cx="348" cy="48" r="9" fill="none" stroke="#ff4d5e" stroke-width="1.8"/>
+    <line x1="348" y1="34" x2="348" y2="41" stroke="#ff4d5e" stroke-width="1.8"/>
+    <line x1="348" y1="55" x2="348" y2="62" stroke="#ff4d5e" stroke-width="1.8"/>
+    <line x1="334" y1="48" x2="341" y2="48" stroke="#ff4d5e" stroke-width="1.8"/>
+    <line x1="355" y1="48" x2="362" y2="48" stroke="#ff4d5e" stroke-width="1.8"/>
+    <circle cx="568" cy="36" r="3.5" fill="#ff4d5e">
+      <animate attributeName="opacity" values="1;0.25;1" dur="2s" begin="0.5s" repeatCount="indefinite"/>
+    </circle>
+    <text x="328" y="96" class="sans" font-size="18" font-weight="700" fill="#e8eff9">Offensive Security</text>
+    <text x="328" y="122" class="mono" font-size="12" fill="#ff4d5e">RED TEAM &amp; RECON</text>
+    <text x="328" y="148" class="sans" font-size="13.5" fill="#9eb0ce">• Ethical Hacking &amp; Pentesting</text>
+    <text x="328" y="170" class="sans" font-size="13.5" fill="#9eb0ce">• Vulnerability Research</text>
+    <text x="328" y="192" class="sans" font-size="13.5" fill="#9eb0ce">• OSINT &amp; Dark Web Intel</text>
+  </g>
+  <rect x="308" y="8" width="284" height="209" rx="14" fill="none" stroke="#1f2b45" stroke-width="1.3"/>
+
+  <!-- CARD 3: ANALYSIS & FORENSICS -->
+  <g clip-path="url(#c3)">
+    <rect x="608" y="8" width="284" height="209" rx="14" fill="url(#cardBg)"/>
+    <rect x="520" y="8" width="120" height="3" fill="url(#cyanEdge)">
+      <animate attributeName="x" values="520;892" dur="4s" begin="2s" repeatCount="indefinite"/>
+    </rect>
+    <circle cx="648" cy="48" r="22" fill="#0d2336" stroke="#2dd4f0" stroke-width="1.4"/>
+    <circle cx="646" cy="46" r="8" fill="none" stroke="#2dd4f0" stroke-width="2"/>
+    <line x1="652" y1="52" x2="660" y2="60" stroke="#2dd4f0" stroke-width="2.4" stroke-linecap="round"/>
+    <circle cx="868" cy="36" r="3.5" fill="#2dd4f0">
+      <animate attributeName="opacity" values="1;0.25;1" dur="2s" begin="1s" repeatCount="indefinite"/>
+    </circle>
+    <text x="628" y="96" class="sans" font-size="18" font-weight="700" fill="#e8eff9">Analysis &amp; Forensics</text>
+    <text x="628" y="122" class="mono" font-size="12" fill="#2dd4f0">THREAT INTEL &amp; DFIR</text>
+    <text x="628" y="148" class="sans" font-size="13.5" fill="#9eb0ce">• Malware &amp; Payload Analysis</text>
+    <text x="628" y="170" class="sans" font-size="13.5" fill="#9eb0ce">• Digital &amp; Network Forensics</text>
+    <text x="628" y="192" class="sans" font-size="13.5" fill="#9eb0ce">• CVE &amp; Campaign Tracking</text>
+  </g>
+  <rect x="608" y="8" width="284" height="209" rx="14" fill="none" stroke="#1f2b45" stroke-width="1.3"/>
+
+  <!-- CARD 4: INFRASTRUCTURE & CLOUD -->
+  <g clip-path="url(#c4)">
+    <rect x="908" y="8" width="284" height="209" rx="14" fill="url(#cardBg)"/>
+    <rect x="820" y="8" width="120" height="3" fill="url(#amberEdge)">
+      <animate attributeName="x" values="820;1192" dur="4s" begin="3s" repeatCount="indefinite"/>
+    </rect>
+    <circle cx="948" cy="48" r="22" fill="#241c0d" stroke="#ffb020" stroke-width="1.4"/>
+    <rect x="936" y="38" width="24" height="8" rx="2" fill="none" stroke="#ffb020" stroke-width="1.8"/>
+    <rect x="936" y="50" width="24" height="8" rx="2" fill="none" stroke="#ffb020" stroke-width="1.8"/>
+    <circle cx="941" cy="42" r="1.4" fill="#ffb020"/>
+    <circle cx="941" cy="54" r="1.4" fill="#ffb020"/>
+    <circle cx="1168" cy="36" r="3.5" fill="#ffb020">
+      <animate attributeName="opacity" values="1;0.25;1" dur="2s" begin="1.5s" repeatCount="indefinite"/>
+    </circle>
+    <text x="928" y="96" class="sans" font-size="18" font-weight="700" fill="#e8eff9">Infrastructure &amp; Cloud</text>
+    <text x="928" y="122" class="mono" font-size="12" fill="#ffb020">SYSTEMS &amp; AUTOMATION</text>
+    <text x="928" y="148" class="sans" font-size="13.5" fill="#9eb0ce">• Linux &amp; Windows Server</text>
+    <text x="928" y="170" class="sans" font-size="13.5" fill="#9eb0ce">• AWS Cloud &amp; Networking</text>
+    <text x="928" y="192" class="sans" font-size="13.5" fill="#9eb0ce">• Scripting, Training &amp; Docs</text>
+  </g>
+  <rect x="908" y="8" width="284" height="209" rx="14" fill="none" stroke="#1f2b45" stroke-width="1.3"/>
+</svg>

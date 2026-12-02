@@ -1,82 +1,226 @@
-# 👋 Hi, I'm Shubham Chaudhary
-
-🎯 **Cybersecurity Enthusiast | Penetration Tester | OSINT Researcher | Dark Web Researcher | Digital Forensics Investigator | Malware Analyst**
-
-Welcome to my GitHub! I'm passionate about securing digital infrastructure, exploring open-source intelligence, and building powerful tools for network analysis and penetration testing.
-
-## 🌐 Socials Links:
-[![Facebook](https://img.shields.io/badge/Facebook-%231877F2.svg?logo=Facebook&logoColor=white)](https://www.facebook.com/Xpert4Cyber) [![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://instagram.com/xpert4cyber) [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/shubham-chaudhary-6360561b9) [![X](https://img.shields.io/badge/X-black.svg?logo=X&logoColor=white)](https://x.com/Xpert4Cyber) [![YouTube](https://img.shields.io/badge/YouTube-%23FF0000.svg?logo=YouTube&logoColor=white)](https://youtube.com/@Tutorials4Cyber) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:xpert4cyber@gmail.com) 
-
-## 💰 You can help me by Donating
-  [![PayPal](https://img.shields.io/badge/PayPal-00457C?style=for-the-badge&logo=paypal&logoColor=white)](https://paypal.me/Chaudhary699) 
-
 <div align="center">
-  <svg width="100%" height="150px" viewBox="0 0 800 200" xmlns="http://www.w3.org/2000/svg" preserveAspectRatio="none">
-    <defs>
-      <linearGradient id="grad1" x1="0%" y1="0%" x2="100%" y2="100%">
-        <stop offset="0%" stop-color="#000428">
-          <animate attributeName="stop-color" values="#000428; #004e92; #000428" dur="6s" repeatCount="indefinite" />
-        </stop>
-        <stop offset="100%" stop-color="#004e92">
-          <animate attributeName="stop-color" values="#004e92; #000428; #004e92" dur="6s" repeatCount="indefinite" />
-        </stop>
-      </linearGradient>
-    </defs>
-    <rect width="100%" height="100%" fill="url(#grad1)" />
-  </svg>
-
-  <div style="margin-top: -170px; padding: 20px; color: white;">
-    <h3>🕵️ Dark Web Scan</h3>
-    <p style="max-width: 90%; margin: auto;">
-      Use this advanced AI-powered tool to instantly scan known dark web marketplaces, breach forums, and illicit databases to check whether your personal or organizational data has been leaked, sold, or exposed. Stay informed and act fast to secure your identity and prevent misuse of compromised credentials.
-    </p>
-    <a href="https://haveibeenpwned.com/" target="_blank" style="color: orange; font-weight: bold;">🔍 Start Scan</a>
-  </div>
+  <a href="https://www.xpert4cyber.com/" target="_blank" rel="noopener noreferrer">
+    <img src="./assets/hero-cyber.svg" alt="Shubham Chaudhary (Xpert4Cyber) — Cybersecurity Researcher, Threat Hunter, Malware Analyst, Digital Forensics Investigator and Ethical Hacker with 7+ years of experience" width="100%" />
+  </a>
 </div>
 
-## 🔍 About Me
-
-- 🎓 Currently pursuing deep research in **network security**, **OSINT**, and **ethical hacking**.
-- 💼 Working on **automated tools** for footprinting, packet analysis, phishing detection, and network forensics.
-- 🧠 Continuously learning about **DevOps**, **Linux internals**, **cloud security**, and **threat hunting**.
-- 🌐 Actively developing open-source cybersecurity utilities with practical real-world applications.
-
----
-
-## 🧰 Skills & Tools
-
-- **Languages:** Bash, Batch, PowerShell, Python etc
-- **Cybersecurity Tools:** Nmap, TShark/Wireshark, NSE, Metasploit, Nikto, Burp Suite, Security Onion,  etc
-- **OSINT & Automation:** Google Dorking, Email/Phone/Employee Extraction, Custom Scrapers etc
-- **Networking:** TCP/IP, IPv6, FTP, SMB, DNS, VLANs, Routing Protocols etc
-- **Platforms:** Linux (Debian/Ubuntu/Kali), Windows Server, Cisco Packet Tracer, Wireshark etc
-
----
-
-## 🧪 Current Projects
-
-- 🔎 **OSINT CLI Toolkit** – Footprint any domain using deep Google dorking & automation.
-- 📡 **CCTV & IoT Device Scanner** – Detect surveillance devices on local networks (ONVIF, SSDP, mDNS).
-- 🛡️ **Phishing URL Detector** – Analyze and classify malicious URLs using ML and handcrafted features.
-- 📊 **Packet Analyzer GUI** – Analyze `.pcap` files using 200+ TShark filters with professional UI.
-
-# 💻 Tech Stack:
-![C](https://img.shields.io/badge/c-%2300599C.svg?style=for-the-badge&logo=c&logoColor=white) ![C++](https://img.shields.io/badge/c++-%2300599C.svg?style=for-the-badge&logo=c%2B%2B&logoColor=white) ![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white) ![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E) ![CSS3](https://img.shields.io/badge/css3-%231572B6.svg?style=for-the-badge&logo=css3&logoColor=white) ![PHP](https://img.shields.io/badge/php-%23777BB4.svg?style=for-the-badge&logo=php&logoColor=white) ![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54) ![PowerShell](https://img.shields.io/badge/PowerShell-%235391FE.svg?style=for-the-badge&logo=powershell&logoColor=white) ![Bash Script](https://img.shields.io/badge/bash_script-%23121011.svg?style=for-the-badge&logo=gnu-bash&logoColor=white) ![Windows Terminal](https://img.shields.io/badge/Windows%20Terminal-%234D4D4D.svg?style=for-the-badge&logo=windows-terminal&logoColor=white) ![AWS](https://img.shields.io/badge/AWS-%23FF9900.svg?style=for-the-badge&logo=amazon-aws&logoColor=white) ![Cloudflare](https://img.shields.io/badge/Cloudflare-F38020?style=for-the-badge&logo=Cloudflare&logoColor=white) ![Azure](https://img.shields.io/badge/azure-%230072C6.svg?style=for-the-badge&logo=microsoftazure&logoColor=white) ![Google Cloud](https://img.shields.io/badge/GoogleCloud-%234285F4.svg?style=for-the-badge&logo=google-cloud&logoColor=white) ![Apache](https://img.shields.io/badge/apache-%23D42029.svg?style=for-the-badge&logo=apache&logoColor=white) ![Nginx](https://img.shields.io/badge/nginx-%23009639.svg?style=for-the-badge&logo=nginx&logoColor=white) ![MySQL](https://img.shields.io/badge/mysql-4479A1.svg?style=for-the-badge&logo=mysql&logoColor=white) ![MicrosoftSQLServer](https://img.shields.io/badge/Microsoft%20SQL%20Server-CC2927?style=for-the-badge&logo=microsoft%20sql%20server&logoColor=white) ![Canva](https://img.shields.io/badge/Canva-%2300C4CC.svg?style=for-the-badge&logo=Canva&logoColor=white) ![GitHub](https://img.shields.io/badge/github-%23121011.svg?style=for-the-badge&logo=github&logoColor=white) ![TOR](https://img.shields.io/badge/tor-%237E4798.svg?style=for-the-badge&logo=tor-project&logoColor=white) ![Splunk](https://img.shields.io/badge/splunk-%23000000.svg?style=for-the-badge&logo=splunk&logoColor=white) ![Cisco](https://img.shields.io/badge/cisco-%23049fd9.svg?style=for-the-badge&logo=cisco&logoColor=black)
-
-## 🏆 GitHub Trophies
-![](https://github-profile-trophy.vercel.app/?username=Xpert4Cyber&theme=radical&no-frame=false&no-bg=true&margin-w=4)
-<h3 align="center">Skills & Specializations</h3>
-
 <p align="center">
-  <img src="https://img.shields.io/badge/Hardware_&_Networking-000000?style=for-the-badge&logo=server&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Windows_Server-0078D6?style=for-the-badge&logo=windows&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Linux_Server-FCC624?style=for-the-badge&logo=linux&logoColor=black"/>
-  <img src="https://img.shields.io/badge/OS_Virtualization-2496ED?style=for-the-badge&logo=docker&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Cyber_Security-0F0F0F?style=for-the-badge&logo=hackthebox&logoColor=9FEF00"/>
-  <img src="https://img.shields.io/badge/Ethical_Hacking-FF0000?style=for-the-badge&logo=kalilinux&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Digital_Forensics-6A1B9A?style=for-the-badge&logo=autopsy&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Malware_Analysis-2E7D32?style=for-the-badge&logo=virustotal&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Threat_Hunting_&_Monitoring-1E88E5?style=for-the-badge&logo=wireshark&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Cloud_Computing-4285F4?style=for-the-badge&logo=googlecloud&logoColor=white"/>
+  <a href="https://www.xpert4cyber.com/"><img src="https://img.shields.io/badge/Blog-xpert4cyber.com-2dd4f0?style=for-the-badge&logo=googlechrome&logoColor=060912" alt="Xpert4Cyber Official Blog" /></a>
+  <a href="https://xpert4cyber.github.io/xpert4cyber/"><img src="https://img.shields.io/badge/Portfolio-Live%20SOC%20Lab-3ddc97?style=for-the-badge&logo=githubpages&logoColor=060912" alt="Shubham Chaudhary Interactive Portfolio" /></a>
+  <a href="https://linkedin.com/in/shubham-chaudhary-6360561b9"><img src="https://img.shields.io/badge/LinkedIn-Connect-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="Shubham Chaudhary on LinkedIn" /></a>
+  <a href="https://youtube.com/@Tutorials4Cyber"><img src="https://img.shields.io/badge/YouTube-Tutorials4Cyber-FF0000?style=for-the-badge&logo=youtube&logoColor=white" alt="Tutorials4Cyber YouTube Channel" /></a>
+  <a href="https://x.com/Xpert4Cyber"><img src="https://img.shields.io/badge/X-@Xpert4Cyber-111827?style=for-the-badge&logo=x&logoColor=white" alt="Xpert4Cyber on X" /></a>
+  <a href="mailto:xpert4cyber@gmail.com"><img src="https://img.shields.io/badge/Email-xpert4cyber@gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email Shubham Chaudhary" /></a>
 </p>
 
+# Shubham Chaudhary (Xpert4Cyber) — Cybersecurity Researcher, Threat Hunter & Ethical Hacker
+
+**Shubham Chaudhary** (founder of **[Xpert4Cyber](https://www.xpert4cyber.com/)**) is a **Cybersecurity Engineer and Researcher** based in **Himachal Pradesh, India**, with **7+ years of hands-on experience (2019–Present)** across **threat hunting and monitoring, malware analysis, digital forensics, ethical hacking, penetration testing, OSINT, Linux, Windows Server, AWS, and network security**.
+
+Currently leading independent security research at **[xpert4cyber.com](https://www.xpert4cyber.com/)**, he investigates **CVEs, malware campaigns, and active threat actors**, publishes actionable detection and command-line guides for **SOC analysts and penetration testers**, and maintains open-source scripting utilities such as **[Learn2Scripting](https://github.com/xpert4cyber/Learn2Scripting)**. He is **available immediately for Remote and Hybrid cybersecurity roles**.
+
+<div align="center">
+  <img src="./assets/divider-pulse.svg" alt="" width="100%" />
+</div>
+
+## Profile Snapshot & Verified Identity
+
+Shubham Chaudhary combines defensive SOC operations, offensive security testing, and over four years of technical cybersecurity instruction to make complex threats practical and verifiable for security teams and practitioners.
+
+| Profile Attribute | Verified Details |
+| :--- | :--- |
+| **Full Name & Brand** | Shubham Chaudhary · **Xpert4Cyber** (`@Xpert4Cyber`) |
+| **Primary Roles** | Cybersecurity Researcher · Threat Hunter · Malware Analyst · Digital Forensics Investigator · Ethical Hacker |
+| **Experience** | **7+ Years** (2019 – Present) across SOC operations, research, networking, and security instruction |
+| **Location & Work Mode** | Himachal Pradesh, India · **Open to Remote / Hybrid** (Available Immediately) |
+| **Official Website & Portfolio** | [xpert4cyber.com](https://www.xpert4cyber.com/) · [xpert4cyber.github.io/xpert4cyber](https://xpert4cyber.github.io/xpert4cyber/) |
+| **Current Research Focus** | CVE analysis, malware campaigns, threat actor tracking, OSINT automation, and CLI security guides |
+| **Featured Repository** | [github.com/xpert4cyber/Learn2Scripting](https://github.com/xpert4cyber/Learn2Scripting) |
+| **Languages** | English · Hindi · Pahadi |
+
+<div align="center">
+  <img src="./assets/soc-terminal.svg" alt="Animated SOC terminal and defense matrix showing threat hunting, CVE research, TShark packet capture analysis, and OSINT scripting" width="100%" />
+</div>
+
+<div align="center">
+  <img src="./assets/divider-pulse.svg" alt="" width="100%" />
+</div>
+
+## Core Cybersecurity & Infrastructure Capabilities
+
+Shubham's technical background spans blue-team monitoring, red-team assessment, forensic investigation, and multi-OS infrastructure hardening.
+
+<div align="center">
+  <img src="./assets/architecture-pillars.svg" alt="Four cybersecurity capability pillars: Security Operations, Offensive Security, Analysis and Forensics, and Infrastructure and Cloud" width="100%" />
+</div>
+
+| Capability Domain | Core Competencies & Applied Methods |
+| :--- | :--- |
+| **Security Operations (SOC)** | Threat Hunting & Monitoring, Incident Response, Log Analysis, SIEM Concepts, Vulnerability Assessment |
+| **Offensive Security** | Ethical Hacking, Penetration Testing, Vulnerability Research, Open-Source Intelligence (OSINT), Dark Web Research |
+| **Analysis & Forensics** | Malware Analysis, Digital Forensics (DFIR), CVE Analysis, Threat Actor & Campaign Analysis, Packet Inspection |
+| **Infrastructure & Cloud** | Networking (TCP/IP, IPv6, DNS, SMB, FTP, VLANs, Routing), Linux Server Administration, Windows Server, AWS / Cloud Computing |
+| **Engineering & Enablement** | Technical Writing, Security Automation & Scripting (Python, Bash, PowerShell, Batch), Instructor-Led Training & Mentoring |
+
+<div align="center">
+  <img src="./assets/divider-pulse.svg" alt="" width="100%" />
+</div>
+
+## Professional Experience & Teaching Track Record (2019–Present)
+
+Across seven years in industry operations, network administration, security instruction, and independent threat research, Shubham has supported production infrastructure while training security learners for real-world defense and penetration testing roles.
+
+| Period | Role | Organization | Key Impact & Responsibilities |
+| :--- | :--- | :--- | :--- |
+| **Nov 2025 – Present** | **Cybersecurity Researcher** | **[Xpert4Cyber](https://www.xpert4cyber.com/)** | Researches and publishes technical analyses of CVEs, malware campaigns, and threat actors for SOC analysts and penetration testers; writes practical Linux/Windows CLI security guides, OSINT tutorials, and tool reviews; develops open-source scripting resources in [Learn2Scripting](https://github.com/xpert4cyber/Learn2Scripting). |
+| **2025 – Nov 2025** | **Cyber Security Instructor** | **A2IT InternEdge** | Delivered instructor-led training in ethical hacking, networking, and cybersecurity fundamentals backed by hands-on lab exercises. |
+| **2025** | **Cyber Security Instructor** | **Excellence Technology** | Trained students in core cybersecurity concepts, industry tooling, and practical attack-and-defense techniques. |
+| **2024 – 2025** | **IT & Services Professional** | **DIMTS** | Supported enterprise IT and network services, system administration, and day-to-day security operations. |
+| **2021 – 2024** | **Cyber Security Instructor** | **Thinknext Technologies Pvt. Ltd.** | Taught ethical hacking, digital forensics, malware analysis, Linux and Windows Server administration, and cloud computing; mentored learners through hands-on labs, capstone projects, and entry-level security career readiness. |
+| **2019 – 2020** | **Network Administrator** | **Thinknext Technologies Pvt. Ltd.** | Administered, maintained, and troubleshot network infrastructure, servers, and user endpoints. |
+
+<div align="center">
+  <img src="./assets/divider-pulse.svg" alt="" width="100%" />
+</div>
+
+## Open-Source Cybersecurity Projects & Toolkits
+
+Practical utilities and educational repositories built to automate reconnaissance, packet analysis, phishing classification, and multi-platform scripting.
+
+| Project / Toolkit | Category | Primary Capabilities & Technologies |
+| :--- | :--- | :--- |
+| **[Learn2Scripting](https://github.com/xpert4cyber/Learn2Scripting)** | Automation & Training | Open-source learning and automation scripts spanning **Bash, Batch, PowerShell, and Python** for Linux/Windows administration and security workflows. |
+| **OSINT CLI Toolkit** | Reconnaissance & OSINT | Domain footprinting utility combining structured Google dorking, email/phone/employee discovery, and automated scraping workflows. |
+| **CCTV & IoT Device Scanner** | Network Discovery | Local-network reconnaissance tool detecting surveillance and IoT endpoints via **ONVIF, SSDP, and mDNS** protocols. |
+| **Phishing URL Detector** | Threat Detection | Machine-learning and handcrafted feature classifier engineered to evaluate and flag suspicious or malicious URLs. |
+| **Packet Analyzer GUI** | Network Forensics | Graphical `.pcap` inspection suite leveraging **200+ TShark filters** for rapid protocol triage and anomaly hunting. |
+
+<div align="center">
+  <img src="./assets/divider-pulse.svg" alt="" width="100%" />
+</div>
+
+## Security Stack, Platforms & Protocols
+
+### Security, Forensics & Threat Intelligence Tools
+`Nmap` · `TShark / Wireshark` · `Nmap Scripting Engine (NSE)` · `Metasploit` · `Nikto` · `Burp Suite` · `Security Onion` · `Splunk` · `Tor` · `Autopsy` · `VirusTotal` · `Cisco Packet Tracer`
+
+### Languages, Scripting & Databases
+`Python` · `Bash` · `PowerShell` · `Batch` · `C` · `C++` · `JavaScript` · `PHP` · `HTML5` · `CSS3` · `MySQL` · `Microsoft SQL Server`
+
+### Operating Systems, Cloud & Networking
+`Linux (Debian / Ubuntu / Kali)` · `Windows Server` · `AWS` · `Microsoft Azure` · `Google Cloud` · `Cloudflare` · `Docker / OS Virtualization` · `Apache` · `Nginx` · `TCP/IP` · `IPv6` · `DNS` · `SMB` · `FTP` · `VLANs` · `Routing Protocols`
+
+<p align="center">
+  <img src="https://img.shields.io/badge/Cyber_Security-0F172A?style=for-the-badge&logo=hackthebox&logoColor=9FEF00" alt="Cyber Security" />
+  <img src="https://img.shields.io/badge/Ethical_Hacking-991B1B?style=for-the-badge&logo=kalilinux&logoColor=white" alt="Ethical Hacking & Kali Linux" />
+  <img src="https://img.shields.io/badge/Digital_Forensics-581C87?style=for-the-badge&logo=autopsy&logoColor=white" alt="Digital Forensics" />
+  <img src="https://img.shields.io/badge/Malware_Analysis-14532D?style=for-the-badge&logo=virustotal&logoColor=white" alt="Malware Analysis" />
+  <img src="https://img.shields.io/badge/Threat_Hunting-1E3A8A?style=for-the-badge&logo=wireshark&logoColor=white" alt="Threat Hunting & Wireshark" />
+  <img src="https://img.shields.io/badge/Splunk_SIEM-000000?style=for-the-badge&logo=splunk&logoColor=white" alt="Splunk SIEM" />
+  <img src="https://img.shields.io/badge/Tor_OSINT-7E4798?style=for-the-badge&logo=tor-project&logoColor=white" alt="Tor and Dark Web Research" />
+  <img src="https://img.shields.io/badge/Cisco_Networking-049FD9?style=for-the-badge&logo=cisco&logoColor=white" alt="Cisco Networking" />
+</p>
+
+<p align="center">
+  <img src="https://img.shields.io/badge/Python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54" alt="Python" />
+  <img src="https://img.shields.io/badge/PowerShell-2563EB?style=for-the-badge&logo=powershell&logoColor=white" alt="PowerShell" />
+  <img src="https://img.shields.io/badge/Bash_Script-121011?style=for-the-badge&logo=gnu-bash&logoColor=white" alt="Bash Script" />
+  <img src="https://img.shields.io/badge/C-00599C?style=for-the-badge&logo=c&logoColor=white" alt="C" />
+  <img src="https://img.shields.io/badge/C++-004482?style=for-the-badge&logo=c%2B%2B&logoColor=white" alt="C++" />
+  <img src="https://img.shields.io/badge/JavaScript-323330?style=for-the-badge&logo=javascript&logoColor=F7DF1E" alt="JavaScript" />
+  <img src="https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white" alt="PHP" />
+  <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" alt="HTML5" />
+  <img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white" alt="CSS3" />
+  <img src="https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white" alt="MySQL" />
+  <img src="https://img.shields.io/badge/SQL_Server-CC2927?style=for-the-badge&logo=microsoft%20sql%20server&logoColor=white" alt="Microsoft SQL Server" />
+</p>
+
+<p align="center">
+  <img src="https://img.shields.io/badge/Linux_Server-FCC624?style=for-the-badge&logo=linux&logoColor=black" alt="Linux Server" />
+  <img src="https://img.shields.io/badge/Windows_Server-0078D6?style=for-the-badge&logo=windows&logoColor=white" alt="Windows Server" />
+  <img src="https://img.shields.io/badge/AWS-232F3E?style=for-the-badge&logo=amazon-aws&logoColor=FF9900" alt="Amazon Web Services" />
+  <img src="https://img.shields.io/badge/Azure-0072C6?style=for-the-badge&logo=microsoftazure&logoColor=white" alt="Microsoft Azure" />
+  <img src="https://img.shields.io/badge/Google_Cloud-4285F4?style=for-the-badge&logo=google-cloud&logoColor=white" alt="Google Cloud" />
+  <img src="https://img.shields.io/badge/Cloudflare-F38020?style=for-the-badge&logo=Cloudflare&logoColor=white" alt="Cloudflare" />
+  <img src="https://img.shields.io/badge/Docker_Virtualization-2496ED?style=for-the-badge&logo=docker&logoColor=white" alt="OS Virtualization and Docker" />
+  <img src="https://img.shields.io/badge/Nginx-009639?style=for-the-badge&logo=nginx&logoColor=white" alt="Nginx" />
+  <img src="https://img.shields.io/badge/Apache-D42029?style=for-the-badge&logo=apache&logoColor=white" alt="Apache" />
+</p>
+
+<div align="center">
+  <img src="./assets/divider-pulse.svg" alt="" width="100%" />
+</div>
+
+## Education, Credentials & Languages
+
+- **Diploma in IT (Cyber Security), 1 Year** — Cyber Defence Intelligence *(2019 – 2020)*
+- **10th & 12th** — Himachal Pradesh Board of School Education
+- **Languages:** Hindi · English · Pahadi
+
+<div align="center">
+  <img src="./assets/divider-pulse.svg" alt="" width="100%" />
+</div>
+
+## Breach Exposure & Credential Hygiene Check
+
+Checking whether personal or organizational email addresses have surfaced in known public breaches helps individuals and security teams rotate exposed passwords and enforce multi-factor authentication quickly.
+
+<div align="center">
+  <a href="https://haveibeenpwned.com/" target="_blank" rel="noopener noreferrer">
+    <img src="./assets/breach-check-banner.svg" alt="Check email and credential exposure in known public data breaches via Have I Been Pwned" width="100%" />
+  </a>
+</div>
+
+<div align="center">
+  <img src="./assets/divider-pulse.svg" alt="" width="100%" />
+</div>
+
+## Frequently Asked Questions
+
+### Who is Shubham Chaudhary (Xpert4Cyber)?
+Shubham Chaudhary is a Cybersecurity Engineer, Researcher, and technical educator from Himachal Pradesh, India, and the founder of **Xpert4Cyber** ([xpert4cyber.com](https://www.xpert4cyber.com/)). Since 2019, he has accumulated 7+ years of experience across ethical hacking, threat hunting, malware analysis, digital forensics, OSINT, network administration, and instructor-led security training.
+
+### What cybersecurity topics and research does Xpert4Cyber publish?
+At **Xpert4Cyber**, Shubham publishes technical analyses of CVEs, malware campaigns, and threat actors tailored for SOC analysts and penetration testers, alongside practical command-line security guides for Linux and Windows, OSINT methodologies, cybersecurity tool reviews, and open-source automation scripts via [Learn2Scripting](https://github.com/xpert4cyber/Learn2Scripting).
+
+### What are Shubham Chaudhary's core cybersecurity and infrastructure skills?
+His core stack spans Security Operations (threat hunting, incident response, log analysis, SIEM concepts, vulnerability assessment), Offensive Security (ethical hacking, penetration testing, OSINT, dark web research), Analysis & Forensics (malware analysis, digital forensics, CVE and campaign analysis), and Infrastructure (Linux Server, Windows Server, AWS, networking, and scripting in Python, Bash, PowerShell, and Batch).
+
+### Is Shubham Chaudhary available for Remote or Hybrid cybersecurity roles?
+Yes. Shubham Chaudhary is available immediately for Remote and Hybrid roles in Cybersecurity Research, Threat Hunting, SOC Analysis, Malware Analysis, Digital Forensics, Ethical Hacking, and Security Instruction, and can be reached at [xpert4cyber@gmail.com](mailto:xpert4cyber@gmail.com) or via [LinkedIn](https://linkedin.com/in/shubham-chaudhary-6360561b9).
+
+### How can I check if my email or password was leaked in a data breach?
+You can query your email address on [Have I Been Pwned](https://haveibeenpwned.com/) to verify whether it appears in indexed public data breaches or stealer-log compilations, then immediately rotate affected passwords and enable hardware-backed or app-based two-factor authentication.
+
+<div align="center">
+  <img src="./assets/divider-pulse.svg" alt="" width="100%" />
+</div>
+
+## Connect, Follow & Support Xpert4Cyber
+
+Explore articles, video tutorials, open-source scripts, and direct collaboration channels across verified Xpert4Cyber platforms:
+
+| Platform | Handle / Destination | Focus |
+| :--- | :--- | :--- |
+| **Official Blog** | [xpert4cyber.com](https://www.xpert4cyber.com/) | CVE breakdowns, threat intelligence & CLI security guides |
+| **Interactive Portfolio** | [xpert4cyber.github.io/xpert4cyber](https://xpert4cyber.github.io/xpert4cyber/) | Live SOC simulation, topic overview & encrypted contact form |
+| **GitHub** | [github.com/xpert4cyber](https://github.com/xpert4cyber) | Open-source security scripts & [Learn2Scripting](https://github.com/xpert4cyber/Learn2Scripting) |
+| **LinkedIn** | [shubham-chaudhary-6360561b9](https://linkedin.com/in/shubham-chaudhary-6360561b9) | Professional career updates & hiring inquiries |
+| **YouTube** | [@Tutorials4Cyber](https://youtube.com/@Tutorials4Cyber) | Video walkthroughs & practical cybersecurity tutorials |
+| **Medium** | [@xpert4cyber](https://medium.com/@xpert4cyber) | Long-form cybersecurity stories & defensive guides |
+| **X (Twitter)** | [@Xpert4Cyber](https://x.com/Xpert4Cyber) | Threat alerts, security news & quick defensive tips |
+| **Instagram / Facebook / Pinterest** | [@xpert4cyber](https://instagram.com/xpert4cyber) · [Facebook](https://www.facebook.com/Xpert4Cyber) · [Pinterest](https://in.pinterest.com/xpert4cyber/) | Visual security tips, community updates & infographics |
+
+<p align="center">
+  <a href="https://www.facebook.com/Xpert4Cyber"><img src="https://img.shields.io/badge/Facebook-Xpert4Cyber-%231877F2?style=for-the-badge&logo=Facebook&logoColor=white" alt="Facebook Xpert4Cyber" /></a>
+  <a href="https://instagram.com/xpert4cyber"><img src="https://img.shields.io/badge/Instagram-@xpert4cyber-%23E4405F?style=for-the-badge&logo=Instagram&logoColor=white" alt="Instagram xpert4cyber" /></a>
+  <a href="https://medium.com/@xpert4cyber"><img src="https://img.shields.io/badge/Medium-@xpert4cyber-12100E?style=for-the-badge&logo=medium&logoColor=white" alt="Medium xpert4cyber" /></a>
+  <a href="https://in.pinterest.com/xpert4cyber/"><img src="https://img.shields.io/badge/Pinterest-xpert4cyber-%23BD081C?style=for-the-badge&logo=pinterest&logoColor=white" alt="Pinterest xpert4cyber" /></a>
+  <a href="https://paypal.me/Chaudhary699"><img src="https://img.shields.io/badge/Support_Work-PayPal-00457C?style=for-the-badge&logo=paypal&logoColor=white" alt="Support Shubham Chaudhary via PayPal" /></a>
+</p>
+
+<div align="center">
+  <a href="https://xpert4cyber.github.io/xpert4cyber/#contact" target="_blank" rel="noopener noreferrer">
+    <img src="./assets/footer-cyber.svg" alt="Shubham Chaudhary (Xpert4Cyber) — Available Immediately for Remote and Hybrid Cybersecurity Roles" width="100%" />
+  </a>
+</div>

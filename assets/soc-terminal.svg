@@ -1,0 +1,169 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 330" width="1200" height="330" role="img" aria-labelledby="labTitle labDesc">
+  <title id="labTitle">Xpert4Cyber Live SOC Lab &amp; Defense Telemetry Matrix</title>
+  <desc id="labDesc">Dual-pane animated cybersecurity terminal and defense telemetry monitor highlighting threat hunting, CVE and malware analysis, OSINT recon, and digital forensics.</desc>
+
+  <defs>
+    <linearGradient id="winBg" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#0d1424"/>
+      <stop offset="100%" stop-color="#070c17"/>
+    </linearGradient>
+
+    <linearGradient id="barCyan" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#1e40af"/>
+      <stop offset="100%" stop-color="#2dd4f0"/>
+    </linearGradient>
+
+    <linearGradient id="barGreen" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#065f46"/>
+      <stop offset="100%" stop-color="#3ddc97"/>
+    </linearGradient>
+
+    <linearGradient id="barAmber" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#92400e"/>
+      <stop offset="100%" stop-color="#ffb020"/>
+    </linearGradient>
+
+    <linearGradient id="shimmer" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#ffffff" stop-opacity="0.45"/>
+      <stop offset="100%" stop-color="#ffffff" stop-opacity="0"/>
+    </linearGradient>
+
+    <clipPath id="leftWinClip">
+      <rect x="8" y="8" width="584" height="314" rx="14"/>
+    </clipPath>
+    <clipPath id="rightWinClip">
+      <rect x="608" y="8" width="584" height="314" rx="14"/>
+    </clipPath>
+  </defs>
+
+  <style>
+    .sans { font-family: 'Segoe UI', 'Ubuntu', -apple-system, BlinkMacSystemFont, sans-serif; }
+    .mono { font-family: 'JetBrains Mono', 'Fira Code', 'Cascadia Code', Consolas, monospace; }
+    .wave {
+      stroke-dasharray: 12 6;
+      animation: flowDash 1.4s linear infinite;
+    }
+    @keyframes flowDash {
+      to { stroke-dashoffset: -36; }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      .wave { animation: none !important; }
+    }
+  </style>
+
+  <!-- LEFT PANE: TERMINAL -->
+  <g clip-path="url(#leftWinClip)">
+    <rect x="8" y="8" width="584" height="314" rx="14" fill="url(#winBg)"/>
+    <!-- Window Header -->
+    <rect x="8" y="8" width="584" height="36" fill="#0e172a"/>
+    <line x1="8" y1="44" x2="592" y2="44" stroke="#1f2b45" stroke-width="1"/>
+    <circle cx="30" cy="26" r="5" fill="#ff4d5e"/>
+    <circle cx="48" cy="26" r="5" fill="#ffb020"/>
+    <circle cx="66" cy="26" r="5" fill="#3ddc97"/>
+    <text x="572" y="30" text-anchor="end" class="mono" font-size="11.5" fill="#8a98b5">xpert4cyber ~ threat-intel.sh</text>
+
+    <!-- Active Row Sweep Highlight -->
+    <rect x="20" y="60" width="560" height="22" rx="4" fill="#2dd4f0" fill-opacity="0.06">
+      <animate attributeName="y" values="60;104;148;192;236;60" dur="10s" repeatCount="indefinite"/>
+    </rect>
+
+    <!-- Terminal Lines -->
+    <g class="mono" font-size="12.5">
+      <text x="26" y="76" fill="#3ddc97">$ whoami --profile</text>
+      <text x="26" y="96" fill="#2dd4f0">shubham.chaudhary :: Xpert4Cyber Researcher (7+ yrs)</text>
+
+      <text x="26" y="122" fill="#3ddc97">$ intel --cve --campaigns --actors</text>
+      <text x="26" y="142" fill="#d0ddf2">[+] Published CVE advisories &amp; SOC detection playbooks</text>
+
+      <text x="26" y="168" fill="#3ddc97">$ tshark -r capture.pcap -Y "dns || tls.handshake"</text>
+      <text x="26" y="188" fill="#ffb020">[!] Beaconing anomaly isolated -> IOCs extracted</text>
+
+      <text x="26" y="214" fill="#3ddc97">$ osint --footprint --script Learn2Scripting</text>
+      <text x="26" y="234" fill="#d0ddf2">[+] Bash / PowerShell / Python recon automation ready</text>
+
+      <text x="26" y="260" fill="#3ddc97">$ status --availability</text>
+      <text x="26" y="280" fill="#3ddc97">[READY] Open to Remote &amp; Hybrid Cybersecurity Roles</text>
+
+      <!-- Prompt & Blinking Cursor -->
+      <text x="26" y="304" fill="#8a98b5">root@xpert4cyber:~#</text>
+      <rect x="176" y="292" width="9" height="15" rx="1.5" fill="#2dd4f0">
+        <animate attributeName="opacity" values="1;0;1" dur="1s" repeatCount="indefinite"/>
+      </rect>
+    </g>
+  </g>
+  <rect x="8" y="8" width="584" height="314" rx="14" fill="none" stroke="#1f2b45" stroke-width="1.4"/>
+
+  <!-- RIGHT PANE: DEFENSE MATRIX -->
+  <g clip-path="url(#rightWinClip)">
+    <rect x="608" y="8" width="584" height="314" rx="14" fill="url(#winBg)"/>
+    <!-- Window Header -->
+    <rect x="608" y="8" width="584" height="36" fill="#0e172a"/>
+    <line x1="608" y1="44" x2="1192" y2="44" stroke="#1f2b45" stroke-width="1"/>
+    <circle cx="630" cy="26" r="5" fill="#ff4d5e"/>
+    <circle cx="648" cy="26" r="5" fill="#ffb020"/>
+    <circle cx="666" cy="26" r="5" fill="#3ddc97"/>
+    <circle cx="1096" cy="26" r="4" fill="#3ddc97">
+      <animate attributeName="opacity" values="1;0.25;1" dur="1.5s" repeatCount="indefinite"/>
+    </circle>
+    <text x="1106" y="30" class="mono" font-size="11.5" fill="#3ddc97">LIVE MATRIX</text>
+
+    <!-- Channel 1 -->
+    <g>
+      <text x="630" y="72" class="sans" font-size="13.5" font-weight="600" fill="#e8eff9">Threat Hunting, SIEM &amp; Log Analysis</text>
+      <text x="1168" y="72" text-anchor="end" class="mono" font-size="11.5" font-weight="600" fill="#3ddc97">ACTIVE</text>
+      <rect x="630" y="81" width="538" height="8" rx="4" fill="#152036"/>
+      <rect x="630" y="81" width="510" height="8" rx="4" fill="url(#barGreen)"/>
+      <rect x="630" y="81" width="90" height="8" rx="4" fill="url(#shimmer)">
+        <animate attributeName="x" values="540;1140" dur="2.6s" repeatCount="indefinite"/>
+      </rect>
+    </g>
+
+    <!-- Channel 2 -->
+    <g>
+      <text x="630" y="118" class="sans" font-size="13.5" font-weight="600" fill="#e8eff9">CVE, Malware &amp; Threat Campaign Analysis</text>
+      <text x="1168" y="118" text-anchor="end" class="mono" font-size="11.5" font-weight="600" fill="#2dd4f0">RESEARCHING</text>
+      <rect x="630" y="127" width="538" height="8" rx="4" fill="#152036"/>
+      <rect x="630" y="127" width="496" height="8" rx="4" fill="url(#barCyan)"/>
+      <rect x="630" y="127" width="90" height="8" rx="4" fill="url(#shimmer)">
+        <animate attributeName="x" values="540;1140" dur="2.9s" begin="0.5s" repeatCount="indefinite"/>
+      </rect>
+    </g>
+
+    <!-- Channel 3 -->
+    <g>
+      <text x="630" y="164" class="sans" font-size="13.5" font-weight="600" fill="#e8eff9">Ethical Hacking, Pentesting &amp; OSINT</text>
+      <text x="1168" y="164" text-anchor="end" class="mono" font-size="11.5" font-weight="600" fill="#ffb020">ETHICAL LAB</text>
+      <rect x="630" y="173" width="538" height="8" rx="4" fill="#152036"/>
+      <rect x="630" y="173" width="484" height="8" rx="4" fill="url(#barAmber)"/>
+      <rect x="630" y="173" width="90" height="8" rx="4" fill="url(#shimmer)">
+        <animate attributeName="x" values="540;1140" dur="3.1s" begin="1s" repeatCount="indefinite"/>
+      </rect>
+    </g>
+
+    <!-- Channel 4 -->
+    <g>
+      <text x="630" y="210" class="sans" font-size="13.5" font-weight="600" fill="#e8eff9">DFIR, Linux, Windows Server &amp; AWS Security</text>
+      <text x="1168" y="210" text-anchor="end" class="mono" font-size="11.5" font-weight="600" fill="#3ddc97">VERIFIED</text>
+      <rect x="630" y="219" width="538" height="8" rx="4" fill="#152036"/>
+      <rect x="630" y="219" width="504" height="8" rx="4" fill="url(#barGreen)"/>
+      <rect x="630" y="219" width="90" height="8" rx="4" fill="url(#shimmer)">
+        <animate attributeName="x" values="540;1140" dur="2.8s" begin="1.4s" repeatCount="indefinite"/>
+      </rect>
+    </g>
+
+    <!-- Bottom Packet Telemetry Wave & Stats -->
+    <rect x="630" y="244" width="538" height="62" rx="10" fill="#0b1325" stroke="#1f2b45"/>
+    <path class="wave" d="M 646 276 L 690 276 L 704 258 L 718 292 L 734 266 L 748 276 L 810 276 L 822 260 L 834 290 L 848 270 L 860 276 L 910 276"
+          fill="none" stroke="#2dd4f0" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+    <circle cx="910" cy="276" r="3.5" fill="#3ddc97">
+      <animate attributeName="r" values="3;6;3" dur="1.6s" repeatCount="indefinite"/>
+    </circle>
+
+    <g class="mono" text-anchor="end">
+      <text x="1152" y="268" font-size="11" fill="#8a98b5">EXPERIENCE SPAN</text>
+      <text x="1152" y="290" font-size="15" font-weight="700" fill="#e8eff9">2019 – PRESENT (7+ YRS)</text>
+    </g>
+  </g>
+  <rect x="608" y="8" width="584" height="314" rx="14" fill="none" stroke="#1f2b45" stroke-width="1.4"/>
+</svg>
