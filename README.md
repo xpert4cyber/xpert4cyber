@@ -217,7 +217,7 @@ Explore articles, video tutorials, open-source scripts, and direct collaboration
   <a href="https://instagram.com/xpert4cyber"><img src="https://img.shields.io/badge/Instagram-@xpert4cyber-%23E4405F?style=for-the-badge&logo=Instagram&logoColor=white" alt="Instagram xpert4cyber" /></a>
   <a href="https://medium.com/@xpert4cyber"><img src="https://img.shields.io/badge/Medium-@xpert4cyber-12100E?style=for-the-badge&logo=medium&logoColor=white" alt="Medium xpert4cyber" /></a>
   <a href="https://in.pinterest.com/xpert4cyber/"><img src="https://img.shields.io/badge/Pinterest-xpert4cyber-%23BD081C?style=for-the-badge&logo=pinterest&logoColor=white" alt="Pinterest xpert4cyber" /></a>
-  <a href="https://paypal.me/Chaudhary699"><img src="https://img.shields.io/badge/Support_Work-PayPal-00457C?style=for-the-badge&logo=paypal&logoColor=white" alt="Support Shubham Chaudhary via PayPal" /></a>
+  <a href="https://www.paypal.com/paypalme/Xpert4Cyber?locale.x=en_GB&country.x=IN"><img src="https://img.shields.io/badge/Support_Work-PayPal-00457C?style=for-the-badge&logo=paypal&logoColor=white" alt="Support Shubham Chaudhary via PayPal" /></a>
 </p>
 
 <div align="center">
