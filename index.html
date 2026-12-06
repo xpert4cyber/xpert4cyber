@@ -8,7 +8,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Shubham Chaudhary (Xpert4Cyber) | Cyber Security Engineer &amp; Researcher</title>
 <meta name="description" content="Cyber Security Engineer &amp; Researcher with 7+ years in Ethical Hacking, Digital Forensics, Malware Analysis, Linux, AWS, Windows Server &amp; Network Security.">
-<meta name="keywords" content="Shubham Chaudhary, Xpert4Cyber, Cyber Security Engineer, Cybersecurity Researcher, Ethical Hacking, Digital Forensics, Malware Analysis, Threat Hunting, OSINT, Linux, AWS, Windows Server, Network Security, Learn2Scripting">
+<meta name="keywords" content="Shubham Chaudhary, Xpert4Cyber, AuditVane, Cyber Security Engineer, Cybersecurity Researcher, Ethical Hacking, Digital Forensics, Malware Analysis, Threat Hunting, Microsoft 365 Forensics, Entra ID DFIR, OSINT, Linux, AWS, Windows Server, Network Security, Learn2Scripting, WSOC">
 <meta name="author" content="Shubham Chaudhary">
 <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1">
 <meta name="theme-color" content="#060912">
@@ -40,7 +40,7 @@
       "@id": "https://xpert4cyber.github.io/xpert4cyber/#profilepage",
       "url": "https://xpert4cyber.github.io/xpert4cyber/",
       "name": "Shubham Chaudhary (Xpert4Cyber) — Cyber Security Engineer & Researcher",
-      "dateModified": "2026-12-02",
+      "dateModified": "2026-12-06",
       "mainEntity": { "@id": "https://xpert4cyber.github.io/xpert4cyber/#person" }
     },
     {
@@ -70,6 +70,7 @@
         "Ethical Hacking", "Penetration Testing", "Digital Forensics", "Malware Analysis",
         "Threat Hunting", "Incident Response", "Log Analysis", "SIEM Concepts",
         "CVE Analysis", "Threat Actor & Campaign Analysis", "OSINT", "Dark Web Research",
+        "Microsoft 365 & Entra ID Forensics", "BEC & AiTM Incident Response",
         "Linux Server Administration", "Windows Server", "AWS Cloud Computing", "Network Security"
       ],
       "worksFor": {
@@ -79,7 +80,9 @@
       },
       "sameAs": [
         "https://www.xpert4cyber.com/",
+        "https://www.auditvane.org/",
         "https://github.com/xpert4cyber",
+        "https://github.com/xpert4cyber/auditvane",
         "https://github.com/xpert4cyber/Learn2Scripting",
         "https://github.com/xpert4cyber/windows-speed-optimizer-junk-cleaner",
         "https://www.linkedin.com/in/shubham-chaudhary-6360561b9/",
@@ -89,6 +92,18 @@
         "https://www.facebook.com/Xpert4Cyber",
         "https://in.pinterest.com/xpert4cyber/"
       ]
+    },
+    {
+      "@type": ["SoftwareApplication", "SoftwareSourceCode"],
+      "@id": "https://www.auditvane.org/#software",
+      "name": "AuditVane",
+      "url": "https://www.auditvane.org/",
+      "codeRepository": "https://github.com/xpert4cyber/auditvane",
+      "applicationCategory": "SecurityApplication",
+      "operatingSystem": "Web Browser",
+      "programmingLanguage": "JavaScript, HTML5, CSS3",
+      "description": "Zero-upload, client-side Microsoft 365 Unified Audit Log (AuditData JSON) flattener and Entra ID Sign-In BEC/AiTM incident forensics workbench featuring 12 MITRE ATT&CK detection rules (AV-001 to AV-012) and 50 DFIR guides.",
+      "author": { "@id": "https://xpert4cyber.github.io/xpert4cyber/#person" }
     }
   ]
 }
@@ -269,6 +284,12 @@ a.pill:hover{border-color:var(--cyan);color:var(--cyan)}
 .ptag{font:600 11.5px var(--mono);color:var(--ok);background:rgba(61,220,151,.1);border:1px solid rgba(61,220,151,.25);padding:3px 9px;border-radius:99px}
 .pcard h3{font-size:18.5px;line-height:1.3}
 .pcard p{color:var(--mute);font-size:14.5px;line-height:1.55;flex:1}
+.pcard-feat{grid-column:1/-1;border-color:rgba(45,212,240,.35);background:linear-gradient(135deg,#0f1a31,var(--steel) 58%,#09101f)}
+.pcard-feat::before{opacity:.75}
+.pbadges{display:flex;flex-wrap:wrap;gap:8px}
+.pbadge{font:600 12px var(--mono);color:var(--ice);background:rgba(45,212,240,.08);border:1px solid rgba(45,212,240,.24);padding:4px 10px;border-radius:8px}
+.plinks{display:flex;align-items:center;gap:14px;flex-wrap:wrap}
+.plinks a.live-link{color:var(--ok)}
 .pfoot{display:flex;align-items:center;justify-content:space-between;gap:8px 12px;flex-wrap:wrap;padding-top:10px;border-top:1px solid var(--line);font:600 12.5px var(--mono)}
 .pfoot a{color:var(--cyan);text-decoration:none;display:inline-flex;align-items:center;gap:5px}
 .pfoot a:hover{text-decoration:underline}
@@ -550,7 +571,7 @@ footer{border-top:1px solid var(--line);padding:34px 0;color:var(--mute);font-si
   <h2>SHUBHAM CHAUDHARY</h2>
   <p class="ph-role">Cybersecurity Researcher | Threat Hunting | Malware Analysis | Digital Forensics | Ethical Hacking</p>
   <p class="ph-meta">+91 7627829695 &nbsp;|&nbsp; xpert4cyber@gmail.com &nbsp;|&nbsp; Himachal Pradesh, India &nbsp;|&nbsp; Open to Remote / Hybrid</p>
-  <p class="ph-meta">xpert4cyber.com &nbsp;|&nbsp; github.com/xpert4cyber/Learn2Scripting</p>
+  <p class="ph-meta">xpert4cyber.com &nbsp;|&nbsp; auditvane.org &nbsp;|&nbsp; github.com/xpert4cyber</p>
 </div>
 <div class="sec-head">
   <div class="sec-title-wrap">
@@ -622,7 +643,7 @@ footer{border-top:1px solid var(--line);padding:34px 0;color:var(--mute);font-si
         <ul class="tl-list">
           <li>Research and publish technical analysis of CVEs, malware campaigns and threat actors for SOC analysts, penetration testers and security practitioners.</li>
           <li>Write practical guides on Linux and Windows command-line security tools, OSINT techniques and cybersecurity tool reviews.</li>
-          <li>Develop and maintain open-source learning and scripting resources on GitHub (<a href="https://github.com/xpert4cyber/Learn2Scripting" target="_blank" rel="noopener" style="color:var(--cyan)">Learn2Scripting</a>).</li>
+          <li>Build and maintain open-source security projects on GitHub, including <a href="https://github.com/xpert4cyber/auditvane" target="_blank" rel="noopener" style="color:var(--cyan)">AuditVane</a> (<a href="https://www.auditvane.org/" target="_blank" rel="noopener" style="color:var(--cyan)">auditvane.org</a>), <a href="https://github.com/xpert4cyber/windows-speed-optimizer-junk-cleaner" target="_blank" rel="noopener" style="color:var(--cyan)">WSOC</a>, and <a href="https://github.com/xpert4cyber/Learn2Scripting" target="_blank" rel="noopener" style="color:var(--cyan)">Learn2Scripting</a>.</li>
         </ul>
       </article>
 
@@ -706,13 +727,35 @@ footer{border-top:1px solid var(--line);padding:34px 0;color:var(--mute);font-si
     <div>
       <span class="eyebrow">// 02 · Open-Source &amp; Tooling</span>
       <h2>Projects &amp; Security Utilities</h2>
-      <p class="sub">Practical utilities and scripting resources built for Windows hygiene, OSINT automation, network discovery, phishing classification, and packet forensics.</p>
+      <p class="sub">Open-source utilities and security workbenches built for M365 &amp; Entra ID forensics, Windows hygiene, automation scripting, OSINT, network discovery, and packet triage.</p>
     </div>
   </div>
 </div>
 
 <div class="proj-grid">
-  <article data-i="0" class="pcard rv">
+  <article data-i="0" class="pcard pcard-feat rv">
+    <div class="phead">
+      <div class="pico"><svg viewBox="0 0 24 24"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/><path d="M9 10h6M9 14h4"/></svg></div>
+      <span class="ptag">NEW · LIVE WORKBENCH</span>
+    </div>
+    <h3>AuditVane — Microsoft 365 &amp; Entra ID Incident Forensics Workbench</h3>
+    <p>Zero-upload, 100% static client-side workbench hosted on GitHub Pages that flattens Microsoft Purview Unified Audit Log (<code>AuditData</code> JSON) CSV exports, merges Microsoft Entra ID Sign-In &amp; Directory Audit logs chronologically in UTC, and runs <strong>12 MITRE ATT&amp;CK detection rules (<code>AV-001</code>–<code>AV-012</code>)</strong> inside a browser Web Worker—exporting formula-safe CSVs, IOC JSON bundles, and Markdown incident reports alongside 50 DFIR playbooks.</p>
+    <div class="pbadges">
+      <span class="pbadge">0 Bytes Uploaded</span>
+      <span class="pbadge">12 MITRE ATT&amp;CK Rules</span>
+      <span class="pbadge">BEC &amp; AiTM Triage</span>
+      <span class="pbadge">50 DFIR Guides</span>
+    </div>
+    <div class="pfoot">
+      <span>Client-Side JS · Web Worker · Purview UAL · Entra ID</span>
+      <div class="plinks">
+        <a class="live-link" href="https://www.auditvane.org/" target="_blank" rel="noopener">Live Workbench<svg viewBox="0 0 24 24"><path d="M7 17 17 7M7 7h10v10"/></svg></a>
+        <a href="https://github.com/xpert4cyber/auditvane" target="_blank" rel="noopener">View on GitHub<svg viewBox="0 0 24 24"><path d="M7 17 17 7M7 7h10v10"/></svg></a>
+      </div>
+    </div>
+  </article>
+
+  <article data-i="1" class="pcard rv">
     <div class="phead">
       <div class="pico"><svg viewBox="0 0 24 24"><path d="M13 2 3 14h9l-1 8 10-12h-9z"/></svg></div>
       <span class="ptag">FEATURED REPO</span>
@@ -725,7 +768,7 @@ footer{border-top:1px solid var(--line);padding:34px 0;color:var(--mute);font-si
     </div>
   </article>
 
-  <article data-i="1" class="pcard rv">
+  <article data-i="2" class="pcard rv">
     <div class="phead">
       <div class="pico"><svg viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="16" rx="2"/><path d="m7 9 3 3-3 3M13 15h4"/></svg></div>
       <span class="ptag">FEATURED REPO</span>
@@ -738,7 +781,7 @@ footer{border-top:1px solid var(--line);padding:34px 0;color:var(--mute);font-si
     </div>
   </article>
 
-  <article data-i="2" class="pcard rv">
+  <article data-i="3" class="pcard rv">
     <div class="phead">
       <div class="pico"><svg viewBox="0 0 24 24"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.35-4.35M11 8v6M8 11h6"/></svg></div>
       <span class="ptag">OSINT</span>
@@ -751,7 +794,7 @@ footer{border-top:1px solid var(--line);padding:34px 0;color:var(--mute);font-si
     </div>
   </article>
 
-  <article data-i="3" class="pcard rv">
+  <article data-i="4" class="pcard rv">
     <div class="phead">
       <div class="pico"><svg viewBox="0 0 24 24"><path d="M5 12.55a11 11 0 0 1 14.08 0M1.42 9a16 16 0 0 1 21.16 0M8.53 16.11a6 6 0 0 1 6.95 0M12 20h.01"/></svg></div>
       <span class="ptag">NETWORK RECON</span>
@@ -764,7 +807,7 @@ footer{border-top:1px solid var(--line);padding:34px 0;color:var(--mute);font-si
     </div>
   </article>
 
-  <article data-i="4" class="pcard rv">
+  <article data-i="5" class="pcard rv">
     <div class="phead">
       <div class="pico"><svg viewBox="0 0 24 24"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/><path d="M12 8v4M12 16h.01"/></svg></div>
       <span class="ptag">THREAT DETECTION</span>
@@ -777,7 +820,7 @@ footer{border-top:1px solid var(--line);padding:34px 0;color:var(--mute);font-si
     </div>
   </article>
 
-  <article data-i="5" class="pcard rv">
+  <article data-i="6" class="pcard rv">
     <div class="phead">
       <div class="pico"><svg viewBox="0 0 24 24"><path d="M22 12h-4l-3 9L9 3l-3 9H2"/></svg></div>
       <span class="ptag">DFIR &amp; PCAP</span>
@@ -865,7 +908,7 @@ footer{border-top:1px solid var(--line);padding:34px 0;color:var(--mute);font-si
   </details>
   <details class="faq-item">
     <summary>What kind of research and open-source tools do you publish?<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg></summary>
-    <p>Through Xpert4Cyber, Shubham publishes technical analyses of CVEs, malware campaigns, and threat actors alongside practical Linux and Windows CLI security guides. On GitHub, he maintains open-source projects including <a href="https://github.com/xpert4cyber/Learn2Scripting" target="_blank" rel="noopener" style="color:var(--cyan)">Learn2Scripting</a> and <a href="https://github.com/xpert4cyber/windows-speed-optimizer-junk-cleaner" target="_blank" rel="noopener" style="color:var(--cyan)">Windows Speed Optimizer &amp; Junk Cleaner (WSOC)</a>.</p>
+    <p>Through Xpert4Cyber, Shubham publishes technical analyses of CVEs, malware campaigns, and threat actors alongside practical Linux and Windows CLI security guides. On GitHub, he maintains open-source projects including <a href="https://github.com/xpert4cyber/auditvane" target="_blank" rel="noopener" style="color:var(--cyan)">AuditVane</a> (<a href="https://www.auditvane.org/" target="_blank" rel="noopener" style="color:var(--cyan)">auditvane.org</a>), <a href="https://github.com/xpert4cyber/windows-speed-optimizer-junk-cleaner" target="_blank" rel="noopener" style="color:var(--cyan)">Windows Speed Optimizer &amp; Junk Cleaner (WSOC)</a>, and <a href="https://github.com/xpert4cyber/Learn2Scripting" target="_blank" rel="noopener" style="color:var(--cyan)">Learn2Scripting</a>.</p>
   </details>
   <details class="faq-item">
     <summary>What training and teaching background do you bring?<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg></summary>
@@ -892,7 +935,7 @@ footer{border-top:1px solid var(--line);padding:34px 0;color:var(--mute);font-si
 </div>
 <div class="links">
 <a data-i="0" class="sc rv half" style="--b:#2dd4f0" href="https://www.xpert4cyber.com/" target="_blank" rel="noopener" aria-label="Read the Xpert4Cyber blog"><span class="ic" aria-hidden="true"><svg viewBox="0 0 24 24"><use href="#i-web"/></svg></span><span class="tx"><small>Official Blog</small><strong>xpert4cyber.com</strong><span class="ds">CVE research, malware analysis &amp; CLI guides</span></span><span class="go" aria-hidden="true"><svg viewBox="0 0 14 14"><path d="M3 11 11 3M5 3h6v6"/></svg></span></a>
-<a data-i="1" class="sc rv half" style="--b:#e8eff9" href="https://github.com/xpert4cyber" target="_blank" rel="noopener" aria-label="Explore GitHub repositories"><span class="ic" aria-hidden="true"><svg viewBox="0 0 24 24"><use href="#i-gh"/></svg></span><span class="tx"><small>Code &amp; Tools</small><strong>github.com/xpert4cyber</strong><span class="ds">Learn2Scripting, WSOC &amp; security utilities</span></span><span class="go" aria-hidden="true"><svg viewBox="0 0 14 14"><path d="M3 11 11 3M5 3h6v6"/></svg></span></a>
+<a data-i="1" class="sc rv half" style="--b:#e8eff9" href="https://github.com/xpert4cyber" target="_blank" rel="noopener" aria-label="Explore GitHub repositories"><span class="ic" aria-hidden="true"><svg viewBox="0 0 24 24"><use href="#i-gh"/></svg></span><span class="tx"><small>Code &amp; Tools</small><strong>github.com/xpert4cyber</strong><span class="ds">AuditVane, WSOC &amp; Learn2Scripting utilities</span></span><span class="go" aria-hidden="true"><svg viewBox="0 0 14 14"><path d="M3 11 11 3M5 3h6v6"/></svg></span></a>
 <a data-i="2" class="sc rv half" style="--b:#4aa8ff" href="https://www.linkedin.com/in/shubham-chaudhary-6360561b9/" target="_blank" rel="noopener" aria-label="Connect on LinkedIn"><span class="ic" aria-hidden="true"><svg viewBox="0 0 24 24"><use href="#i-li"/></svg></span><span class="tx"><small>Connect</small><strong>Shubham Chaudhary</strong><span class="ds">Career updates &amp; hiring inquiries</span></span><span class="go" aria-hidden="true"><svg viewBox="0 0 14 14"><path d="M3 11 11 3M5 3h6v6"/></svg></span></a>
 <a data-i="3" class="sc rv half" style="--b:#e8eff9" href="https://medium.com/@xpert4cyber" target="_blank" rel="noopener" aria-label="Read on Medium"><span class="ic" aria-hidden="true"><svg viewBox="0 0 24 24"><use href="#i-md"/></svg></span><span class="tx"><small>Read</small><strong>@xpert4cyber</strong><span class="ds">Long-form security stories &amp; write-ups</span></span><span class="go" aria-hidden="true"><svg viewBox="0 0 14 14"><path d="M3 11 11 3M5 3h6v6"/></svg></span></a>
 <a data-i="4" class="sc rv qtr" style="--b:#e8eff9" href="https://x.com/Xpert4Cyber" target="_blank" rel="noopener" aria-label="Follow on X"><span class="ic" aria-hidden="true"><svg viewBox="0 0 24 24"><use href="#i-x"/></svg></span><span class="tx"><small>Follow</small><strong>@Xpert4Cyber</strong><span class="ds">Threat alerts</span></span><span class="go" aria-hidden="true"><svg viewBox="0 0 14 14"><path d="M3 11 11 3M5 3h6v6"/></svg></span></a>

@@ -17,7 +17,7 @@
 
 **Shubham Chaudhary** (founder of **[Xpert4Cyber](https://www.xpert4cyber.com/)**) is a **Cybersecurity Engineer and Researcher** based in **Himachal Pradesh, India**, with **7+ years of hands-on experience (2019–Present)** across **threat hunting and monitoring, malware analysis, digital forensics, ethical hacking, penetration testing, OSINT, Linux, Windows Server, AWS, and network security**.
 
-Currently leading independent security research at **[xpert4cyber.com](https://www.xpert4cyber.com/)**, he investigates **CVEs, malware campaigns, and active threat actors**, publishes actionable detection and command-line guides for **SOC analysts and penetration testers**, and maintains open-source utilities including **[Learn2Scripting](https://github.com/xpert4cyber/Learn2Scripting)** and **[Windows Speed Optimizer & Junk Cleaner (WSOC)](https://github.com/xpert4cyber/windows-speed-optimizer-junk-cleaner)**. He is **available immediately for Remote and Hybrid cybersecurity roles**.
+Currently leading independent security research at **[xpert4cyber.com](https://www.xpert4cyber.com/)**, he investigates **CVEs, malware campaigns, and active threat actors**, publishes actionable detection and command-line guides for **SOC analysts and penetration testers**, and maintains open-source utilities including **[AuditVane](https://github.com/xpert4cyber/auditvane)** ([auditvane.org](https://www.auditvane.org/)), **[Windows Speed Optimizer & Junk Cleaner (WSOC)](https://github.com/xpert4cyber/windows-speed-optimizer-junk-cleaner)**, and **[Learn2Scripting](https://github.com/xpert4cyber/Learn2Scripting)**. He is **available immediately for Remote and Hybrid cybersecurity roles**.
 
 <div align="center">
   <img src="./assets/divider-pulse.svg" alt="" width="100%" />
@@ -35,7 +35,7 @@ Shubham Chaudhary combines defensive SOC operations, offensive security testing,
 | **Location & Work Mode** | Himachal Pradesh, India · **Open to Remote / Hybrid** (Available Immediately) |
 | **Official Website & Portfolio** | [xpert4cyber.com](https://www.xpert4cyber.com/) · [xpert4cyber.github.io/xpert4cyber](https://xpert4cyber.github.io/xpert4cyber/) |
 | **Current Research Focus** | CVE analysis, malware campaigns, threat actor tracking, OSINT automation, and CLI security guides |
-| **Featured Repositories** | [Learn2Scripting](https://github.com/xpert4cyber/Learn2Scripting) · [Windows Speed Optimizer & Junk Cleaner (WSOC)](https://github.com/xpert4cyber/windows-speed-optimizer-junk-cleaner) |
+| **Featured Repositories** | [AuditVane](https://github.com/xpert4cyber/auditvane) ([auditvane.org](https://www.auditvane.org/)) · [WSOC](https://github.com/xpert4cyber/windows-speed-optimizer-junk-cleaner) · [Learn2Scripting](https://github.com/xpert4cyber/Learn2Scripting) |
 | **Languages** | English · Hindi · Pahadi |
 
 <div align="center">
@@ -72,7 +72,7 @@ Across seven years in industry operations, network administration, security inst
 
 | Period | Role | Organization | Key Impact & Responsibilities |
 | :--- | :--- | :--- | :--- |
-| **Nov 2025 – Present** | **Cybersecurity Researcher** | **[Xpert4Cyber](https://www.xpert4cyber.com/)** | Researches and publishes technical analyses of CVEs, malware campaigns, and threat actors for SOC analysts and penetration testers; writes practical Linux/Windows CLI security guides, OSINT tutorials, and tool reviews; develops open-source scripting resources in [Learn2Scripting](https://github.com/xpert4cyber/Learn2Scripting). |
+| **Nov 2025 – Present** | **Cybersecurity Researcher** | **[Xpert4Cyber](https://www.xpert4cyber.com/)** | Researches and publishes technical analyses of CVEs, malware campaigns, and threat actors for SOC analysts and penetration testers; writes practical Linux/Windows CLI security guides, OSINT tutorials, and tool reviews; builds open-source security projects including [AuditVane](https://github.com/xpert4cyber/auditvane), [WSOC](https://github.com/xpert4cyber/windows-speed-optimizer-junk-cleaner), and [Learn2Scripting](https://github.com/xpert4cyber/Learn2Scripting). |
 | **2025 – Nov 2025** | **Cyber Security Instructor** | **A2IT InternEdge** | Delivered instructor-led training in ethical hacking, networking, and cybersecurity fundamentals backed by hands-on lab exercises. |
 | **2025** | **Cyber Security Instructor** | **Excellence Technology** | Trained students in core cybersecurity concepts, industry tooling, and practical attack-and-defense techniques. |
 | **2024 – 2025** | **IT & Services Professional** | **DIMTS** | Supported enterprise IT and network services, system administration, and day-to-day security operations. |
@@ -85,10 +85,11 @@ Across seven years in industry operations, network administration, security inst
 
 ## Open-Source Cybersecurity Projects & Toolkits
 
-Practical utilities and educational repositories built to automate reconnaissance, packet analysis, phishing classification, and multi-platform scripting.
+Practical utilities and security workbenches built for Microsoft 365/Entra ID forensics, Windows hygiene, reconnaissance, packet analysis, phishing classification, and multi-platform scripting.
 
 | Project / Toolkit | Category | Primary Capabilities & Technologies |
 | :--- | :--- | :--- |
+| **[AuditVane](https://github.com/xpert4cyber/auditvane)** ([auditvane.org](https://www.auditvane.org/)) | M365 & Entra ID Forensics (DFIR) | Zero-upload, 100% client-side **Microsoft Purview Unified Audit Log (`AuditData` JSON)** flattener and **Entra ID Sign-In BEC/AiTM** incident forensics workbench merging logs chronologically in UTC, running **12 MITRE ATT&CK rules (`AV-001`–`AV-012`)** in a Web Worker, generating CSV-formula-safe/IOC JSON/Markdown exports, plus **50 DFIR playbooks & guides**. |
 | **[Windows Speed Optimizer & Junk Cleaner (WSOC)](https://github.com/xpert4cyber/windows-speed-optimizer-junk-cleaner)** | Windows Automation & System Hygiene | Single-file, native **Windows Batch (`.bat`)** optimizer for Windows 10/11 featuring A–Z junk/cache/WinSxS cleanup, SSD TRIM & HDD optimization, `/DRYRUN` preview, automatic System Restore Point safety, and zero external binaries or telemetry. |
 | **[Learn2Scripting](https://github.com/xpert4cyber/Learn2Scripting)** | Automation & Training | Open-source learning and automation scripts spanning **Bash, Batch, PowerShell, and Python** for Linux/Windows administration and security workflows. |
 | **OSINT CLI Toolkit** | Reconnaissance & OSINT | Domain footprinting utility combining structured Google dorking, email/phone/employee discovery, and automated scraping workflows. |
@@ -182,7 +183,7 @@ Checking whether personal or organizational email addresses have surfaced in kno
 Shubham Chaudhary is a Cybersecurity Engineer, Researcher, and technical educator from Himachal Pradesh, India, and the founder of **Xpert4Cyber** ([xpert4cyber.com](https://www.xpert4cyber.com/)). Since 2019, he has accumulated 7+ years of experience across ethical hacking, threat hunting, malware analysis, digital forensics, OSINT, network administration, and instructor-led security training.
 
 ### What cybersecurity topics and research does Xpert4Cyber publish?
-At **Xpert4Cyber**, Shubham publishes technical analyses of CVEs, malware campaigns, and threat actors tailored for SOC analysts and penetration testers, alongside practical command-line security guides for Linux and Windows, OSINT methodologies, cybersecurity tool reviews, and open-source utilities such as [Learn2Scripting](https://github.com/xpert4cyber/Learn2Scripting) and [Windows Speed Optimizer & Junk Cleaner (WSOC)](https://github.com/xpert4cyber/windows-speed-optimizer-junk-cleaner).
+At **Xpert4Cyber**, Shubham publishes technical analyses of CVEs, malware campaigns, and threat actors tailored for SOC analysts and penetration testers, alongside practical command-line security guides for Linux and Windows, OSINT methodologies, cybersecurity tool reviews, and open-source utilities such as [AuditVane](https://github.com/xpert4cyber/auditvane) ([auditvane.org](https://www.auditvane.org/)), [Windows Speed Optimizer & Junk Cleaner (WSOC)](https://github.com/xpert4cyber/windows-speed-optimizer-junk-cleaner), and [Learn2Scripting](https://github.com/xpert4cyber/Learn2Scripting).
 
 ### What are Shubham Chaudhary's core cybersecurity and infrastructure skills?
 His core stack spans Security Operations (threat hunting, incident response, log analysis, SIEM concepts, vulnerability assessment), Offensive Security (ethical hacking, penetration testing, OSINT, dark web research), Analysis & Forensics (malware analysis, digital forensics, CVE and campaign analysis), and Infrastructure (Linux Server, Windows Server, AWS, networking, and scripting in Python, Bash, PowerShell, and Batch).
@@ -205,7 +206,8 @@ Explore articles, video tutorials, open-source scripts, and direct collaboration
 | :--- | :--- | :--- |
 | **Official Blog** | [xpert4cyber.com](https://www.xpert4cyber.com/) | CVE breakdowns, threat intelligence & CLI security guides |
 | **Interactive Portfolio** | [xpert4cyber.github.io/xpert4cyber](https://xpert4cyber.github.io/xpert4cyber/) | Live SOC simulation, topic overview & encrypted contact form |
-| **GitHub** | [github.com/xpert4cyber](https://github.com/xpert4cyber) | Open-source utilities ([Learn2Scripting](https://github.com/xpert4cyber/Learn2Scripting), [WSOC](https://github.com/xpert4cyber/windows-speed-optimizer-junk-cleaner)) |
+| **AuditVane DFIR Workbench** | [auditvane.org](https://www.auditvane.org/) | Zero-upload M365 Unified Audit Log & Entra ID incident forensics workbench + 50 DFIR guides |
+| **GitHub** | [github.com/xpert4cyber](https://github.com/xpert4cyber) | Open-source utilities ([AuditVane](https://github.com/xpert4cyber/auditvane), [WSOC](https://github.com/xpert4cyber/windows-speed-optimizer-junk-cleaner), [Learn2Scripting](https://github.com/xpert4cyber/Learn2Scripting)) |
 | **LinkedIn** | [shubham-chaudhary-6360561b9](https://linkedin.com/in/shubham-chaudhary-6360561b9) | Professional career updates & hiring inquiries |
 | **YouTube** | [@Tutorials4Cyber](https://youtube.com/@Tutorials4Cyber) | Video walkthroughs & practical cybersecurity tutorials |
 | **Medium** | [@xpert4cyber](https://medium.com/@xpert4cyber) | Long-form cybersecurity stories & defensive guides |
