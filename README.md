@@ -5,11 +5,11 @@
 </div>
 
 <p align="center">
-  <a href="https://www.xpert4cyber.com/"><img src="https://img.shields.io/badge/Blog-xpert4cyber.com-2dd4f0?style=for-the-badge&logo=googlechrome&logoColor=060912" alt="Xpert4Cyber Official Blog" /></a>
-  <a href="https://xpert4cyber.github.io/xpert4cyber/"><img src="https://img.shields.io/badge/Portfolio-Live%20SOC%20Lab-3ddc97?style=for-the-badge&logo=githubpages&logoColor=060912" alt="Shubham Chaudhary Interactive Portfolio" /></a>
-  <a href="https://linkedin.com/in/shubham-chaudhary-6360561b9"><img src="https://img.shields.io/badge/LinkedIn-Connect-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="Shubham Chaudhary on LinkedIn" /></a>
-  <a href="https://youtube.com/@Tutorials4Cyber"><img src="https://img.shields.io/badge/YouTube-Tutorials4Cyber-FF0000?style=for-the-badge&logo=youtube&logoColor=white" alt="Tutorials4Cyber YouTube Channel" /></a>
-  <a href="https://x.com/Xpert4Cyber"><img src="https://img.shields.io/badge/X-@Xpert4Cyber-111827?style=for-the-badge&logo=x&logoColor=white" alt="Xpert4Cyber on X" /></a>
+  <a href="https://www.xpert4cyber.com/" target="_blank" rel="noopener noreferrer"><img src="https://img.shields.io/badge/Blog-xpert4cyber.com-2dd4f0?style=for-the-badge&logo=googlechrome&logoColor=060912" alt="Xpert4Cyber Official Blog" /></a>
+  <a href="https://xpert4cyber.github.io/xpert4cyber/" target="_blank" rel="noopener noreferrer"><img src="https://img.shields.io/badge/Portfolio-Live%20SOC%20Lab-3ddc97?style=for-the-badge&logo=githubpages&logoColor=060912" alt="Shubham Chaudhary Interactive Portfolio" /></a>
+  <a href="https://linkedin.com/in/shubham-chaudhary-6360561b9" target="_blank" rel="noopener noreferrer"><img src="https://img.shields.io/badge/LinkedIn-Connect-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="Shubham Chaudhary on LinkedIn" /></a>
+  <a href="https://youtube.com/@Tutorials4Cyber" target="_blank" rel="noopener noreferrer"><img src="https://img.shields.io/badge/YouTube-Tutorials4Cyber-FF0000?style=for-the-badge&logo=youtube&logoColor=white" alt="Tutorials4Cyber YouTube Channel" /></a>
+  <a href="https://x.com/Xpert4Cyber" target="_blank" rel="noopener noreferrer"><img src="https://img.shields.io/badge/X-@Xpert4Cyber-111827?style=for-the-badge&logo=x&logoColor=white" alt="Xpert4Cyber on X" /></a>
   <a href="mailto:xpert4cyber@gmail.com"><img src="https://img.shields.io/badge/Email-xpert4cyber@gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email Shubham Chaudhary" /></a>
 </p>
 
@@ -219,11 +219,11 @@ Explore articles, video tutorials, open-source scripts, and direct collaboration
 | **Instagram / Facebook / Pinterest** | [@xpert4cyber](https://instagram.com/xpert4cyber) · [Facebook](https://www.facebook.com/Xpert4Cyber) · [Pinterest](https://in.pinterest.com/xpert4cyber/) | Visual security tips, community updates & infographics |
 
 <p align="center">
-  <a href="https://www.facebook.com/Xpert4Cyber"><img src="https://img.shields.io/badge/Facebook-Xpert4Cyber-%231877F2?style=for-the-badge&logo=Facebook&logoColor=white" alt="Facebook Xpert4Cyber" /></a>
-  <a href="https://instagram.com/xpert4cyber"><img src="https://img.shields.io/badge/Instagram-@xpert4cyber-%23E4405F?style=for-the-badge&logo=Instagram&logoColor=white" alt="Instagram xpert4cyber" /></a>
-  <a href="https://medium.com/@xpert4cyber"><img src="https://img.shields.io/badge/Medium-@xpert4cyber-12100E?style=for-the-badge&logo=medium&logoColor=white" alt="Medium xpert4cyber" /></a>
-  <a href="https://in.pinterest.com/xpert4cyber/"><img src="https://img.shields.io/badge/Pinterest-xpert4cyber-%23BD081C?style=for-the-badge&logo=pinterest&logoColor=white" alt="Pinterest xpert4cyber" /></a>
-  <a href="https://www.paypal.com/paypalme/Xpert4Cyber?locale.x=en_GB&country.x=IN"><img src="https://img.shields.io/badge/Support_Work-PayPal-00457C?style=for-the-badge&logo=paypal&logoColor=white" alt="Support Shubham Chaudhary via PayPal" /></a>
+  <a href="https://www.facebook.com/Xpert4Cyber" target="_blank" rel="noopener noreferrer"><img src="https://img.shields.io/badge/Facebook-Xpert4Cyber-%231877F2?style=for-the-badge&logo=Facebook&logoColor=white" alt="Facebook Xpert4Cyber" /></a>
+  <a href="https://instagram.com/xpert4cyber" target="_blank" rel="noopener noreferrer"><img src="https://img.shields.io/badge/Instagram-@xpert4cyber-%23E4405F?style=for-the-badge&logo=Instagram&logoColor=white" alt="Instagram xpert4cyber" /></a>
+  <a href="https://medium.com/@xpert4cyber" target="_blank" rel="noopener noreferrer"><img src="https://img.shields.io/badge/Medium-@xpert4cyber-12100E?style=for-the-badge&logo=medium&logoColor=white" alt="Medium xpert4cyber" /></a>
+  <a href="https://in.pinterest.com/xpert4cyber/" target="_blank" rel="noopener noreferrer"><img src="https://img.shields.io/badge/Pinterest-xpert4cyber-%23BD081C?style=for-the-badge&logo=pinterest&logoColor=white" alt="Pinterest xpert4cyber" /></a>
+  <a href="https://www.paypal.com/paypalme/Xpert4Cyber?locale.x=en_GB&country.x=IN" target="_blank" rel="noopener noreferrer"><img src="https://img.shields.io/badge/Support_Work-PayPal-00457C?style=for-the-badge&logo=paypal&logoColor=white" alt="Support Shubham Chaudhary via PayPal" /></a>
 </p>
 
 <div align="center">
