@@ -181,20 +181,75 @@ Checking whether personal or organizational email addresses have surfaced in kno
 
 ## Frequently Asked Questions
 
-### Who is Shubham Chaudhary (Xpert4Cyber)?
+<details>
+<summary><strong>Who is Shubham Chaudhary (Xpert4Cyber)?</strong></summary>
+
 Shubham Chaudhary is a Cybersecurity Engineer, Researcher, and technical educator from Himachal Pradesh, India, and the founder of **Xpert4Cyber** ([xpert4cyber.com](https://www.xpert4cyber.com/)). Since 2019, he has accumulated 7+ years of experience across ethical hacking, threat hunting, malware analysis, digital forensics, OSINT, network administration, and instructor-led security training.
 
-### What cybersecurity topics and research does Xpert4Cyber publish?
+</details>
+
+<details>
+<summary><strong>What cybersecurity topics and research does Xpert4Cyber publish?</strong></summary>
+
 At <a href="https://www.xpert4cyber.com/" target="_blank" rel="noopener noreferrer"><img src="./assets/icons/xpert4cyber.svg" alt="" width="16" height="16" align="absmiddle" /></a> **Xpert4Cyber**, Shubham publishes technical analyses of CVEs, malware campaigns, and threat actors tailored for SOC analysts and penetration testers, alongside practical command-line security guides for Linux and Windows, OSINT methodologies, cybersecurity tool reviews, and open-source utilities such as <a href="https://github.com/xpert4cyber/wlmm-windows-logs-monitor" target="_blank" rel="noopener noreferrer"><img src="./assets/icons/wlmm.png" alt="" width="16" height="16" align="absmiddle" /></a> [WLMM EventPrism](https://github.com/xpert4cyber/wlmm-windows-logs-monitor) ([wlmm.org](https://wlmm.org/)), <a href="https://github.com/xpert4cyber/auditvane" target="_blank" rel="noopener noreferrer"><img src="./assets/icons/auditvane.svg" alt="" width="16" height="16" align="absmiddle" /></a> [AuditVane](https://github.com/xpert4cyber/auditvane) ([auditvane.org](https://www.auditvane.org/)), <a href="https://github.com/xpert4cyber/lureflint" target="_blank" rel="noopener noreferrer"><img src="./assets/icons/lureflint.svg" alt="" width="16" height="16" align="absmiddle" /></a> [Lureflint](https://github.com/xpert4cyber/lureflint) ([lureflint.com](https://www.lureflint.com/)), <a href="https://github.com/xpert4cyber/windows-speed-optimizer-junk-cleaner" target="_blank" rel="noopener noreferrer"><img src="./assets/icons/wsoc.svg" alt="" width="16" height="16" align="absmiddle" /></a> [Windows Speed Optimizer & Junk Cleaner (WSOC)](https://github.com/xpert4cyber/windows-speed-optimizer-junk-cleaner), and <a href="https://github.com/xpert4cyber/Learn2Scripting" target="_blank" rel="noopener noreferrer"><img src="./assets/icons/learn2scripting.svg" alt="" width="16" height="16" align="absmiddle" /></a> [Learn2Scripting](https://github.com/xpert4cyber/Learn2Scripting).
 
-### What are Shubham Chaudhary's core cybersecurity and infrastructure skills?
+</details>
+
+<details>
+<summary><strong>What are Shubham Chaudhary's core cybersecurity and infrastructure skills?</strong></summary>
+
 His core stack spans Security Operations (threat hunting, incident response, log analysis, SIEM concepts, vulnerability assessment), Offensive Security (ethical hacking, penetration testing, OSINT, dark web research), Analysis & Forensics (malware analysis, digital forensics, CVE and campaign analysis), and Infrastructure (Linux Server, Windows Server, AWS, networking, and scripting in Python, Bash, PowerShell, and Batch).
 
-### Is Shubham Chaudhary available for Remote or Hybrid cybersecurity roles?
+</details>
+
+<details>
+<summary><strong>Is Shubham Chaudhary available for Remote or Hybrid cybersecurity roles?</strong></summary>
+
 Yes. Shubham Chaudhary is available immediately for Remote and Hybrid roles in Cybersecurity Research, Threat Hunting, SOC Analysis, Malware Analysis, Digital Forensics, Ethical Hacking, and Security Instruction, and can be reached at [xpert4cyber@gmail.com](mailto:xpert4cyber@gmail.com) or via [LinkedIn](https://linkedin.com/in/shubham-chaudhary-6360561b9).
 
-### How can I check if my email or password was leaked in a data breach?
+</details>
+
+<details>
+<summary><strong>How can I check if my email or password was leaked in a data breach?</strong></summary>
+
 You can query your email address on [Have I Been Pwned](https://haveibeenpwned.com/) to verify whether it appears in indexed public data breaches or stealer-log compilations, then immediately rotate affected passwords and enable hardware-backed or app-based two-factor authentication.
+
+</details>
+
+<details>
+<summary><strong>What is WLMM EventPrism (wlmm.org)?</strong></summary>
+
+<a href="https://github.com/xpert4cyber/wlmm-windows-logs-monitor" target="_blank" rel="noopener noreferrer"><img src="./assets/icons/wlmm.png" alt="" width="16" height="16" align="absmiddle" /></a> **[WLMM EventPrism](https://github.com/xpert4cyber/wlmm-windows-logs-monitor)** ([wlmm.org](https://wlmm.org/)) is a free, MIT-licensed offline-first **C# / `.NET 10` WPF** Windows event log manager, SIEM, SOC, and DFIR monitor for Windows 10, 11, and Server (2016–2025, x64/ARM64). It runs in-process with **zero open network ports**, **159 built-in MITRE ATT&CK rules**, Telemetry Engine v5.0 with rollback (including opt-in Sysmon 4.90), 6-framework compliance checks, hash-chained `wlmm-audit.jsonl` logging, 16 UI languages with RTL support, and a companion **5,269-record** knowledge base (`638` Windows Event IDs); bundled offline `Tracking DB` packs add **14,012 external Sigma/Hayabusa/Elastic/Splunk/Sentinel rules**, **1.1M+ threat IOCs**, **278 EVTX attack samples**, and **9 GeoIP MMDBs with 249 country flags**.
+
+</details>
+
+<details>
+<summary><strong>What are AuditVane (auditvane.org) and Lureflint (lureflint.com)?</strong></summary>
+
+<a href="https://github.com/xpert4cyber/auditvane" target="_blank" rel="noopener noreferrer"><img src="./assets/icons/auditvane.svg" alt="" width="16" height="16" align="absmiddle" /></a> **[AuditVane](https://github.com/xpert4cyber/auditvane)** ([auditvane.org](https://www.auditvane.org/)) is a zero-upload, 100% client-side Microsoft Purview Unified Audit Log (`AuditData` JSON) flattener and Entra ID Sign-In BEC/AiTM incident forensics workbench featuring **12 MITRE ATT&CK detection rules (`AV-001`–`AV-012`)** and **50 DFIR playbooks**. <a href="https://github.com/xpert4cyber/lureflint" target="_blank" rel="noopener noreferrer"><img src="./assets/icons/lureflint.svg" alt="" width="16" height="16" align="absmiddle" /></a> **[Lureflint](https://github.com/xpert4cyber/lureflint)** ([lureflint.com](https://www.lureflint.com/)) is a zero-execution, 100% client-side static dissector for HTML smuggling, phishing `.svg`/`.svgz`, ClickFix fake-CAPTCHA lures, `.hta`, `.js`, `.vbs`, `.ps1`, and `.eml` files with offline QR/XOR decoding, hash and YARA exports, **10 micro-tools**, and **520 technical guides**.
+
+</details>
+
+<details>
+<summary><strong>What teaching, training, and mentoring experience does Shubham Chaudhary have?</strong></summary>
+
+Shubham brings over four years of instructor-led cybersecurity teaching across **Thinknext Technologies Pvt. Ltd.** (2021–2024), **Excellence Technology** (2025), and **A2IT InternEdge** (2025). He trained and mentored learners through hands-on labs in ethical hacking, digital forensics, malware analysis, Linux and Windows Server administration, cloud computing, and networking, helping prepare students for entry-level security roles.
+
+</details>
+
+<details>
+<summary><strong>What is Shubham Chaudhary's education, career span, and spoken languages?</strong></summary>
+
+He holds a **1-Year Diploma in IT (Cyber Security)** from **Cyber Defence Intelligence** (2019–2020) and completed 10th & 12th under the **Himachal Pradesh Board of School Education**. With **7+ years of experience (2019–Present)** spanning network administration, enterprise IT operations (**DIMTS**, 2024–2025), security instruction, and independent research, he speaks **English**, **Hindi**, and **Pahadi**.
+
+</details>
+
+<details>
+<summary><strong>How can recruiters, teams, or learners contact Shubham or support Xpert4Cyber?</strong></summary>
+
+For hiring, research collaborations, or training inquiries, email [xpert4cyber@gmail.com](mailto:xpert4cyber@gmail.com), message on [LinkedIn](https://linkedin.com/in/shubham-chaudhary-6360561b9), or use the contact form on the [interactive portfolio](https://xpert4cyber.github.io/xpert4cyber/#contact). You can follow new guides on [xpert4cyber.com](https://www.xpert4cyber.com/), [YouTube (@Tutorials4Cyber)](https://youtube.com/@Tutorials4Cyber), [Medium](https://medium.com/@xpert4cyber), and [X (@Xpert4Cyber)](https://x.com/Xpert4Cyber), or support open-source work via [PayPal](https://www.paypal.com/paypalme/Xpert4Cyber?locale.x=en_GB&country.x=IN).
+
+</details>
 
 <div align="center">
   <img src="./assets/divider-pulse.svg" alt="" width="100%" />
