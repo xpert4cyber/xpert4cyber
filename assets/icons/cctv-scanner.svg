@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64" role="img" aria-label="CCTV and IoT Device Scanner Icon">
+  <defs>
+    <linearGradient id="cctv-g" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#3ddc97"/>
+      <stop offset="100%" stop-color="#0ea5e9"/>
+    </linearGradient>
+  </defs>
+  <rect x="2" y="2" width="60" height="60" rx="14" fill="#070d1a" stroke="#1e3a5f" stroke-width="2"/>
+  <path d="M13 28a26 26 0 0 1 38 0" fill="none" stroke="#3ddc97" stroke-opacity="0.55" stroke-width="2.4" stroke-linecap="round"/>
+  <path d="M19 35a18 18 0 0 1 26 0" fill="none" stroke="#2dd4f0" stroke-opacity="0.85" stroke-width="2.6" stroke-linecap="round"/>
+  <path d="M25 42a10 10 0 0 1 14 0" fill="none" stroke="url(#cctv-g)" stroke-width="2.8" stroke-linecap="round"/>
+  <circle cx="32" cy="48" r="4" fill="#3ddc97"/>
+  <circle cx="32" cy="48" r="1.6" fill="#070d1a"/>
+</svg>

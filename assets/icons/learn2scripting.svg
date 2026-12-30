@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64" role="img" aria-label="Learn2Scripting Icon">
+  <defs>
+    <linearGradient id="l2s-g" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#2dd4f0"/>
+      <stop offset="100%" stop-color="#3ddc97"/>
+    </linearGradient>
+  </defs>
+  <rect x="2" y="2" width="60" height="60" rx="14" fill="#070d1a" stroke="#1e3a5f" stroke-width="2"/>
+  <rect x="11" y="13" width="42" height="38" rx="6" fill="#0b1529" stroke="url(#l2s-g)" stroke-width="2.2"/>
+  <line x1="11" y1="22" x2="53" y2="22" stroke="#1f2b45" stroke-width="1.6"/>
+  <circle cx="17" cy="17.5" r="1.6" fill="#ff4d5e"/>
+  <circle cx="22.5" cy="17.5" r="1.6" fill="#ffb020"/>
+  <circle cx="28" cy="17.5" r="1.6" fill="#3ddc97"/>
+  <path d="M18 30L26 36.5L18 43" fill="none" stroke="#3ddc97" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"/>
+  <line x1="30" y1="43" x2="44" y2="43" stroke="#2dd4f0" stroke-width="3.2" stroke-linecap="round"/>
+</svg>
